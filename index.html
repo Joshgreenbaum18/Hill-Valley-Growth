@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hill Valley Healthcare — CGO Strategic Blueprint</title>
+<meta name="description" content="Hill Valley Healthcare Chief Growth Officer Strategic Blueprint 2025–2029. Where Hospitality Meets Healthcare. 39 facilities. 6 states. TCM, CCM, Infusion, RPM ancillary models.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+:root{--t:#C8923A;--b:#3D6FB5;--g:#3BA87A;--pk:#C45278;--v:#7B5CF0;--tl:#2ABFB0;--bg:#07080A;--sf:#0D1118;--cd:#121820;--br:#1E2A38;--tx:#F2EDE8;--mu:#8A9AAA;--su:#A8B8C4}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:'Syne',sans-serif;overflow-x:hidden;min-height:100vh}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(rgba(200,146,58,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(200,146,58,.025) 1px,transparent 1px);background-size:52px 52px}
+nav{position:fixed;top:0;left:0;right:0;z-index:200;height:58px;background:rgba(7,8,10,.95);backdrop-filter:blur(20px);border-bottom:1px solid var(--br);display:flex;align-items:center;justify-content:space-between;padding:0 40px;gap:8px}
+.nb{display:flex;align-items:center;gap:12px;cursor:pointer;text-decoration:none}
+.nlogo{width:32px;height:32px;border-radius:7px;background:linear-gradient(135deg,var(--t),var(--b));display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;color:#fff;flex-shrink:0}
+.nword{font-family:'Cormorant Garamond',serif;font-size:17px;font-weight:700;color:var(--tx)}
+.ntag{font-family:'JetBrains Mono',monospace;font-size:8px;color:var(--t);letter-spacing:.18em;line-height:1.2}
+.nl{display:flex;gap:2px;flex-wrap:wrap}
+.nl button{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.07em;text-transform:uppercase;color:var(--mu);background:transparent;border:1px solid transparent;padding:6px 11px;border-radius:5px;cursor:pointer;transition:all .15s;white-space:nowrap}
+.nl button:hover{color:var(--tx);border-color:var(--br)}
+.nl button.on{color:var(--t);border-color:rgba(200,146,58,.3);background:rgba(200,146,58,.08)}
+.ncta{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;background:var(--t);color:#000;font-weight:600;padding:8px 16px;border-radius:6px;border:none;cursor:pointer;transition:all .15s;white-space:nowrap;flex-shrink:0}
+.ncta:hover{background:#e0a84a;transform:translateY(-1px)}
+.pg{display:none;animation:fu .4s ease both}
+.pg.on{display:block}
+@keyframes fu{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.wrap{max-width:1100px;margin:0 auto;padding:52px 40px 80px}
+.ey{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.28em;text-transform:uppercase;color:var(--b);margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.ey::before{content:'';width:18px;height:1px;background:var(--b)}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(24px,3.5vw,42px);font-weight:700;color:var(--tx);margin-bottom:10px;line-height:1.1}
+.sub{font-size:13px;color:var(--mu);line-height:1.8;max-width:660px;margin-bottom:32px}
+.card{background:var(--cd);border:1px solid var(--br);border-radius:12px;padding:22px 26px}
+.ctit{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th{text-align:left;padding:8px 10px;color:var(--mu);font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.08em;border-bottom:1px solid var(--br);font-weight:400}
+td{padding:9px 10px;border-bottom:1px solid #101820;color:var(--su);vertical-align:top}
+tr:last-child td{border-bottom:none}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:700px){.g2{grid-template-columns:1fr}}
+/* HERO */
+.hero{position:relative;overflow:hidden;min-height:calc(100vh - 58px);padding-top:58px;display:flex;flex-direction:column;justify-content:center}
+.hero-glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 70% 55% at 65% 38%,rgba(61,111,181,.08) 0%,transparent 60%),radial-gradient(ellipse 40% 40% at 20% 70%,rgba(200,146,58,.06) 0%,transparent 55%)}
+.hero-inner{max-width:1100px;margin:0 auto;padding:70px 40px 130px;position:relative;z-index:1;width:100%}
+.hero-tag{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--t);margin-bottom:20px;display:flex;align-items:center;gap:14px}
+.hero-tag::before{content:'';width:44px;height:1px;background:var(--t)}
+.hero-h1{font-family:'Cormorant Garamond',serif;font-size:clamp(44px,7.5vw,90px);font-weight:700;line-height:1.0;letter-spacing:-.025em;color:var(--tx);margin-bottom:8px}
+.hero-h1 span{color:var(--t)}
+.hero-deck{font-family:'Cormorant Garamond',serif;font-size:clamp(16px,2.2vw,22px);font-weight:600;font-style:italic;color:var(--mu);margin-bottom:28px}
+.hero-desc{font-size:14px;color:var(--su);line-height:1.85;max-width:560px;margin-bottom:40px}
+.hero-stats{display:flex;gap:28px;flex-wrap:wrap;margin-bottom:44px}
+.hstat{border-left:2px solid var(--br);padding-left:16px}
+.hstat-v{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:700;color:var(--tx);line-height:1}
+.hstat-v.acc{color:var(--t)}
+.hstat-l{font-size:10px;color:var(--mu);letter-spacing:.07em;margin-top:3px}
+.hero-btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn-pri{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;background:linear-gradient(90deg,var(--t),var(--b));color:#fff;font-weight:600;padding:13px 26px;border-radius:7px;border:none;cursor:pointer;transition:all .2s}
+.btn-pri:hover{transform:translateY(-2px);opacity:.9}
+.btn-ghost{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;background:transparent;color:var(--tx);padding:12px 26px;border-radius:7px;border:1px solid var(--br);cursor:pointer;transition:all .2s}
+.btn-ghost:hover{border-color:var(--t);color:var(--t)}
+.ticker{position:absolute;bottom:0;left:0;right:0;border-top:1px solid var(--br);background:rgba(13,17,24,.9);padding:10px 40px;display:flex;gap:32px;overflow-x:auto;white-space:nowrap}
+.titem{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--mu)}
+.titem strong{color:var(--t)}
+.tsep{color:var(--br)}
+.co-card{background:linear-gradient(135deg,#101820,#070810);border:1px solid rgba(200,146,58,.3);border-left:4px solid var(--t);border-radius:10px;padding:20px 24px;margin-bottom:24px}
+.co-bdg{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.15em;color:var(--t);background:rgba(200,146,58,.1);border:1px solid rgba(200,146,58,.2);border-radius:3px;padding:2px 8px;display:inline-block;margin-bottom:12px}
+.co-txt{font-size:13px;color:#e0d8d0;line-height:1.9}
+.co-txt strong{color:var(--t);font-weight:600}
+.resp-card{background:var(--sf);border:1px solid var(--br);border-radius:10px;overflow:hidden;margin-bottom:12px}
+.rh{padding:12px 18px;display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--br)}
+.ri{font-size:16px}.rn{font-size:13px;font-weight:600;color:var(--tx)}
+.rb{padding:14px 18px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:600px){.rb{grid-template-columns:1fr}}
+.rlbl{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.1em;margin-bottom:5px}
+.rverb{font-size:11px;color:#e0d8d0;line-height:1.7;border-left:2px solid;padding-left:10px;margin:0}
+.rexec{list-style:none;margin:0;padding:0}
+.rexec li{display:flex;gap:6px;font-size:11px;color:var(--su);line-height:1.55;margin-bottom:5px}
+.metgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:12px;margin-bottom:22px}
+.met{background:var(--cd);border:1px solid var(--br);border-radius:10px;padding:14px 16px;position:relative;overflow:hidden;transition:transform .2s}
+.met:hover{transform:translateY(-2px)}
+.mbar{position:absolute;top:0;left:0;right:0;height:2px}
+.mlbl{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.1em;color:var(--mu);margin-bottom:7px}
+.mval{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:700;color:var(--tx);margin-bottom:4px;line-height:1}
+.mch{font-size:11px;font-weight:600}
+.msub{font-size:10px;color:var(--mu)}
+.sync-bar{background:linear-gradient(90deg,#0d1820,#0a1018);border:1px solid rgba(200,146,58,.2);border-radius:8px;padding:10px 18px;margin-bottom:20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.sdot{width:7px;height:7px;border-radius:50%;background:var(--t);box-shadow:0 0 7px var(--t);animation:pulse 2s infinite;flex-shrink:0}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+.slbl{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--t);letter-spacing:.1em}
+.ssrc{font-size:10px;color:var(--mu);margin-left:7px}
+.smeta{display:flex;gap:16px;flex-wrap:wrap}
+.si .sl{font-family:'JetBrains Mono',monospace;font-size:8px;color:var(--mu);letter-spacing:.07em}
+.si .sv{font-size:11px;font-weight:600;color:var(--tx)}
+.pulse-bar{background:linear-gradient(90deg,#0d1820,#0a1018);border:1px solid rgba(200,146,58,.2);border-radius:8px;padding:10px 18px;margin-bottom:20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.pdot{width:7px;height:7px;border-radius:50%;background:var(--t);box-shadow:0 0 7px var(--t);animation:pulse 2s infinite;flex-shrink:0}
+.plbl{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--t);letter-spacing:.1em}
+.pstats{display:flex;flex-wrap:wrap}
+.pi{border-left:1px solid var(--br);padding:0 12px}
+.pi .pl{font-family:'JetBrains Mono',monospace;font-size:7px;color:var(--mu);letter-spacing:.07em}
+.pi .pv{font-size:10px;color:#e0d8d0;margin-top:1px}
+/* ANCILLARY MODEL CARDS */
+.anc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-bottom:26px}
+.anc-card{background:var(--cd);border:1px solid var(--br);border-radius:14px;overflow:hidden;transition:transform .2s}
+.anc-card:hover{transform:translateY(-3px)}
+.anc-header{padding:16px 20px;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--br)}
+.anc-icon{font-size:22px;flex-shrink:0}
+.anc-name{font-family:'Cormorant Garamond',serif;font-size:17px;font-weight:700;color:var(--tx)}
+.anc-full{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.1em;margin-top:2px}
+.anc-body{padding:16px 20px}
+.anc-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+.anc-stat{background:var(--sf);border:1px solid var(--br);border-radius:7px;padding:10px 12px;text-align:center}
+.anc-stat-v{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:700;color:var(--tx);margin-bottom:2px}
+.anc-stat-l{font-family:'JetBrains Mono',monospace;font-size:7px;letter-spacing:.08em;color:var(--mu)}
+.anc-items{list-style:none;margin:0;padding:0}
+.anc-items li{display:flex;gap:6px;font-size:11px;color:var(--su);line-height:1.55;margin-bottom:4px}
+.strat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:16px;margin-bottom:26px}
+.strat-card{background:var(--cd);border:1px solid var(--br);border-radius:12px;padding:22px;transition:transform .2s}
+.strat-card:hover{transform:translateY(-3px)}
+.strat-icon{font-size:24px;margin-bottom:10px}
+.strat-name{font-family:'Cormorant Garamond',serif;font-size:16px;font-weight:700;margin-bottom:14px;color:var(--tx)}
+.strat-items{list-style:none;padding:0;margin:0}
+.strat-items li{font-size:11px;color:var(--su);padding:6px 0;border-bottom:1px solid #101820;display:flex;gap:7px;line-height:1.55}
+.strat-items li:last-child{border-bottom:none}
+.phase-card{background:var(--cd);border:1px solid var(--br);border-radius:12px;overflow:hidden;margin-bottom:16px}
+.ph{padding:15px 22px;display:flex;align-items:center;gap:14px}
+.pnum{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500;flex-shrink:0}
+.ptag{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.14em;margin-bottom:2px}
+.pname{font-family:'Cormorant Garamond',serif;font-size:17px;font-weight:700;color:var(--tx)}
+.pb{padding:15px 22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:9px}
+.ms{display:flex;gap:8px;align-items:flex-start}
+.msdot{width:5px;height:5px;border-radius:50%;margin-top:6px;flex-shrink:0}
+.mstxt{font-size:11.5px;color:var(--su);line-height:1.6}
+.deal-card{background:var(--sf);border:1px solid var(--br);border-radius:10px;overflow:hidden;margin-bottom:14px;transition:border-color .2s}
+.deal-card:hover{border-color:var(--t)}
+.dh{padding:12px 18px;display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px solid var(--br);flex-wrap:wrap;gap:8px}
+.dn{font-size:13px;font-weight:600;color:var(--tx)}
+.dt{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.08em;margin-top:3px}
+.dmeta{display:flex;gap:8px;flex-wrap:wrap}
+.dchip{background:var(--cd);border:1px solid var(--br);border-radius:5px;padding:5px 9px;text-align:center;min-width:80px}
+.dcl{font-family:'JetBrains Mono',monospace;font-size:7px;letter-spacing:.07em;color:var(--mu);margin-bottom:2px}
+.dcv{font-size:10px;font-weight:600;color:var(--tx)}
+.db{padding:12px 18px;display:grid;grid-template-columns:2fr 1fr;gap:14px}
+@media(max-width:600px){.db{grid-template-columns:1fr}}
+.dilbl{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.08em;color:var(--mu);margin-bottom:5px}
+.ditxt{font-size:11px;color:var(--su);line-height:1.65}
+.dsrc{font-size:9px;color:#3a5a78;font-style:italic;margin-top:5px}
+.droilbl{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.08em;color:var(--t);margin-bottom:5px}
+.watching{background:var(--sf);border:1px solid var(--br);border-radius:10px;padding:14px;transition:border-color .2s}
+.watching:hover{border-color:var(--t)}
+.wt{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:6px;gap:6px}
+.wn{font-size:12px;font-weight:600;color:var(--tx);line-height:1.4}
+.wu{font-family:'JetBrains Mono',monospace;font-size:7px;padding:2px 6px;border-radius:3px;white-space:nowrap}
+.wsz{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.07em;margin-bottom:7px}
+.wsig{font-size:10px;color:var(--mu);line-height:1.6;margin-bottom:6px}
+.wsig span{color:#4a6080}
+.wwhy{font-size:10px;color:#e0d8d0;line-height:1.6;border-top:1px solid var(--br);padding-top:7px}
+.wwhy span{color:var(--t)}
+.org-row{background:var(--sf);border:1px solid var(--br);border-radius:8px;padding:12px 16px;margin-bottom:10px;display:grid;grid-template-columns:200px 1fr 185px;gap:14px;align-items:center}
+@media(max-width:750px){.org-row{grid-template-columns:1fr}}
+.orole{font-size:12px;font-weight:600;color:var(--tx);margin-bottom:2px}
+.orep{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.07em}
+.oscope{font-size:11px;color:var(--su);line-height:1.55}
+.okpi{border-radius:6px;padding:8px 11px}
+.okl{font-family:'JetBrains Mono',monospace;font-size:7px;letter-spacing:.07em;margin-bottom:2px}
+.okv{font-size:10px;color:#e0d8d0;line-height:1.45}
+.hire-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.hire{background:var(--sf);border:1px solid var(--br);border-radius:9px;padding:14px}
+.hiret{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:7px;gap:6px}
+.hiren{font-size:12px;font-weight:600;color:var(--tx);line-height:1.35}
+.hirew{font-family:'JetBrains Mono',monospace;font-size:7px;padding:2px 6px;border-radius:3px;white-space:nowrap}
+.hired{font-size:11px;color:var(--mu);line-height:1.55}
+.cap-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.cap{background:var(--sf);border:1px solid var(--br);border-radius:9px;padding:14px}
+.capl{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.08em;margin-bottom:4px}
+.capv{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:700;color:var(--tx);margin-bottom:4px}
+.capd{font-size:11px;color:var(--mu);line-height:1.5}
+.action-dark{background:linear-gradient(135deg,#0d1820,#07080A);border:1px solid var(--br);border-radius:12px;padding:22px 26px}
+.albl{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.18em;color:var(--t);margin-bottom:14px}
+.agrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.acard{background:var(--cd);border:1px solid var(--br);border-radius:8px;padding:12px 14px}
+.atop{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:6px;gap:6px}
+.anm{font-size:11px;font-weight:600;color:var(--tx);line-height:1.35}
+.adu{font-family:'JetBrains Mono',monospace;font-size:9px}
+.adsc{font-size:10px;color:var(--mu);line-height:1.55}
+.qwgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.qwc{background:var(--sf);border:1px solid var(--br);border-radius:9px;padding:14px}
+.qwp{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.1em;margin-bottom:9px}
+.qwl{list-style:none;margin:0;padding:0}
+.qwl li{display:flex;gap:6px;font-size:11px;color:var(--su);line-height:1.55;margin-bottom:4px}
+.roi-note{font-size:11px;color:var(--su);padding:9px 14px;background:rgba(200,146,58,.05);border:1px solid rgba(200,146,58,.18);border-radius:6px;margin-bottom:14px}
+.roi-note span{color:var(--t)}
+.thesis{background:linear-gradient(135deg,#0d1820,#07080A);border:1px solid var(--br);border-radius:12px;padding:28px 34px;text-align:center;margin-top:26px}
+.thlbl{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.2em;color:var(--b);margin-bottom:10px}
+.thq{font-family:'Cormorant Garamond',serif;font-size:clamp(14px,2vw,19px);font-style:italic;color:#e0d8d0;line-height:1.9;max-width:700px;margin:0 auto 12px}
+.thatr{font-size:11px;color:#3a5a78}
+.valsource{font-size:9px;color:#3a5a78;border-top:1px solid var(--br);padding-top:9px;margin-top:10px;font-style:italic}
+@media(max-width:900px){.nl{display:none}}
+@media(max-width:600px){.wrap{padding:40px 20px 60px}.hero-inner{padding:50px 20px 110px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nb" onclick="goPg('home')">
+    <div class="nlogo">HV</div>
+    <div><div class="nword">Hill Valley Healthcare</div><div class="ntag">CGO · Strategic Blueprint</div></div>
+  </a>
+  <div class="nl">
+    <button id="nb-home" class="on" onclick="goPg('home')">Home</button>
+    <button id="nb-role" onclick="goPg('role')">The Role</button>
+    <button id="nb-ancillary" onclick="goPg('ancillary')">Ancillary</button>
+    <button id="nb-strategy" onclick="goPg('strategy')">Strategy</button>
+    <button id="nb-dash" onclick="goPg('dash')">Dashboard</button>
+    <button id="nb-sales" onclick="goPg('sales')">Sales Team</button>
+    <button id="nb-acq" onclick="goPg('acq')">Live M&amp;A</button>
+    <button id="nb-road" onclick="goPg('road')">Roadmap</button>
+  </div>
+  <button class="ncta" onclick="goPg('ancillary')">Ancillary Models →</button>
+</nav>
+
+<!-- HOME -->
+<div id="pg-home" class="pg on">
+<div class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <div class="hero-tag">Chief Growth Officer · Strategic Blueprint 2025–2029</div>
+    <div class="hero-h1">Hill Valley<br><span>Growth</span><br>Blueprint</div>
+    <div class="hero-deck">Where Hospitality Meets Healthcare — and Revenue Meets Mission</div>
+    <p class="hero-desc">Hill Valley Healthcare supports 39 SNF and senior living communities across 6 states with a "People First" philosophy. This blueprint charts the CGO's path to deepening revenue per facility, scaling ancillary models (TCM, CCM, RPM, Infusion), and expanding the portfolio to 75+ facilities by 2029.</p>
+    <div class="hero-stats">
+      <div class="hstat"><div class="hstat-v acc">39</div><div class="hstat-l">Facilities Supported</div></div>
+      <div class="hstat"><div class="hstat-v">6</div><div class="hstat-l">States Active</div></div>
+      <div class="hstat"><div class="hstat-v acc">$290B</div><div class="hstat-l">SNF Market by 2033</div></div>
+      <div class="hstat"><div class="hstat-v">75+</div><div class="hstat-l">2029 Facility Target</div></div>
+    </div>
+    <div class="hero-btns">
+      <button class="btn-pri" onclick="goPg('ancillary')">Ancillary Revenue Models</button>
+      <button class="btn-ghost" onclick="goPg('role')">View CGO Role</button>
+      <button class="btn-ghost" onclick="goPg('dash')">Open Dashboard</button>
+    </div>
+  </div>
+  <div class="ticker">
+    <span class="titem"><strong>39 Facilities</strong> MD · NV · TN · VA · WA · WV</span>
+    <span class="tsep">·</span>
+    <span class="titem"><strong>People First</strong> Philosophy</span>
+    <span class="tsep">·</span>
+    <span class="titem"><strong>SNF + Rehab + Memory Care + Senior Living</strong></span>
+    <span class="tsep">·</span>
+    <span class="titem"><strong>TCM · CCM · RPM · Infusion</strong> Ancillary Revenue Opportunity</span>
+    <span class="tsep">·</span>
+    <span class="titem"><strong>hillvalleyhc.com</strong> · info@hillvalleyhc.com</span>
+  </div>
+</div>
+</div>
+
+<!-- THE ROLE -->
+<div id="pg-role" class="pg" style="padding-top:58px">
+<div class="wrap">
+  <div class="ey">Chief Growth Officer · Role Brief</div>
+  <h2>The Mandate: Deepen Revenue, Expand the Portfolio, Lead the Market</h2>
+  <p class="sub">Hill Valley Healthcare is at an inflection point. With 39 facilities across 6 states and a platform built for scale, the CGO's mission is to unlock ancillary revenue streams within every existing facility, drive new facility growth, and build the partnerships that make Hill Valley the operator of choice in every market it enters.</p>
+
+  <div class="co-card">
+    <div class="co-bdg">COMPANY MISSION — HILLVALLEYHC.COM</div>
+    <p class="co-txt">"At Hill Valley Healthcare, our 'People First' philosophy along with our focus on hospitality is at the heart of everything we do. Providing residents with the specialized medical attention they need in a warm, engaging, and personalized environment." <strong>Where Hospitality Meets Healthcare.</strong></p>
+  </div>
+
+  <div class="card" style="border-top:2px solid var(--t);margin-bottom:22px">
+    <div class="ctit" style="color:var(--t)">CGO Core Qualifications</div>
+    <div id="quals-el"></div>
+  </div>
+  <div class="card" style="border-top:2px solid var(--b);margin-bottom:22px">
+    <div class="ctit" style="color:var(--b)">CGO Core Responsibilities</div>
+    <div id="resps-el"></div>
+  </div>
+  <div class="card" style="border-top:2px solid var(--t)">
+    <div class="ctit" style="color:var(--t)">CGO 90-Day Quick Win Plan</div>
+    <div class="qwgrid" id="qw-el"></div>
+  </div>
+
+  <div style="margin-top:26px" class="card">
+    <div class="ctit" style="color:var(--b)">Hill Valley Service Lines — From the Website</div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px">
+      <div style="background:var(--sf);border:1px solid var(--br);border-radius:9px;padding:14px;border-top:2px solid var(--t)"><div style="font-size:12px;font-weight:600;color:var(--t);margin-bottom:5px">Skilled Nursing</div><p style="font-size:11px;color:var(--mu);line-height:1.55">Long-term nursing, sub-acute, post-surgical, on-site dialysis, ventilator/respiratory care, wound care, IV therapy, and pain management.</p></div>
+      <div style="background:var(--sf);border:1px solid var(--br);border-radius:9px;padding:14px;border-top:2px solid var(--b)"><div style="font-size:12px;font-weight:600;color:var(--b);margin-bottom:5px">Rehabilitation</div><p style="font-size:11px;color:var(--mu);line-height:1.55">PT, OT, Speech Therapy, post-surgical, orthopedic, and cardiac rehab — short-term and long-term programs.</p></div>
+      <div style="background:var(--sf);border:1px solid var(--br);border-radius:9px;padding:14px;border-top:2px solid var(--g)"><div style="font-size:12px;font-weight:600;color:var(--g);margin-bottom:5px">Memory Care</div><p style="font-size:11px;color:var(--mu);line-height:1.55">Specialized dementia and Alzheimer's care with individualized programming and secure environments.</p></div>
+      <div style="background:var(--sf);border:1px solid var(--br);border-radius:9px;padding:14px;border-top:2px solid var(--pk)"><div style="font-size:12px;font-weight:600;color:var(--pk);margin-bottom:5px">Senior Living</div><p style="font-size:11px;color:var(--mu);line-height:1.55">Assisted living communities with hospitality-first design — comfort, dignity, and quality at the heart of every interaction.</p></div>
+      <div style="background:var(--sf);border:1px solid var(--br);border-radius:9px;padding:14px;border-top:2px solid var(--v)"><div style="font-size:12px;font-weight:600;color:var(--v);margin-bottom:5px">Specialized Clinical Services</div><p style="font-size:11px;color:var(--mu);line-height:1.55">Diabetes care, cardiac care, palliative and hospice care, and advanced clinical programs delivered with a People First philosophy.</p></div>
+    </div>
+  </div>
+
+  <div class="thesis"><div class="thlbl">CGO OPPORTUNITY THESIS</div><p class="thq">"Hill Valley has 39 facilities, a distinctive brand, and a hospitality-first model that residents and families love. The CGO's job is to make every existing facility more profitable through ancillary programs, and to add 35+ new facilities by 2029 — making Hill Valley the most recognizable name in post-acute care."</p><div class="thatr">— Chief Growth Officer, Hill Valley Healthcare · 2025</div></div>
+</div>
+</div>
+
+<!-- ANCILLARY BUSINESS MODELS -->
+<div id="pg-ancillary" class="pg" style="padding-top:58px">
+<div class="wrap">
+  <div class="ey">Ancillary Revenue Models</div>
+  <h2>Five High-Margin Programs. One Existing Platform.</h2>
+  <p class="sub">Hill Valley's 39 facilities are an untapped distribution network for ancillary clinical programs. TCM, CCM, RPM, Infusion, and Behavioral Health each layer additional revenue onto existing census — without adding beds, without new leases, without major capital.</p>
+
+  <div class="co-card" style="border-left-color:var(--t)">
+    <div class="co-bdg">ANCILLARY REVENUE OPPORTUNITY</div>
+    <p class="co-txt">At 39 facilities with an average of 120 beds each = <strong>~4,680 residents.</strong> If each ancillary program captures just 20% penetration across the portfolio, the combined revenue potential exceeds <strong style="color:var(--t)">$25M–$45M in new annual revenue</strong> — without acquiring a single new facility.</p>
+  </div>
+
+  <div class="anc-grid">
+
+    <!-- TCM -->
+    <div class="anc-card" style="border-top:3px solid var(--t)">
+      <div class="anc-header" style="background:rgba(200,146,58,.06)">
+        <div class="anc-icon" style="color:var(--t)">⚕</div>
+        <div>
+          <div class="anc-name">TCM</div>
+          <div class="anc-full" style="color:var(--t)">TRANSITIONAL CARE MANAGEMENT</div>
+        </div>
+      </div>
+      <div class="anc-body">
+        <div class="anc-row">
+          <div class="anc-stat"><div class="anc-stat-v" style="color:var(--t)">$227</div><div class="anc-stat-l">CPT 99495 (Mod. Complexity)</div></div>
+          <div class="anc-stat"><div class="anc-stat-v" style="color:var(--t)">$322</div><div class="anc-stat-l">CPT 99496 (High Complexity)</div></div>
+          <div class="anc-stat"><div class="anc-stat-v" style="color:var(--g)">$1.8M+</div><div class="anc-stat-l">Est. Annual Revenue (HV)</div></div>
+          <div class="anc-stat"><div class="anc-stat-v" style="color:var(--b)">30 days</div><div class="anc-stat-l">Post-Discharge Window</div></div>
+        </div>
+        <ul class="anc-items">
+          <li><span style="color:var(--t)">›</span><strong style="color:var(--tx)">What it is:</strong> Structured care coordination for patients discharged from SNF/inpatient within 30 days — physician or NP-led follow-up to prevent readmission.</li>
+          <li><span style="color:var(--t)">›</span><strong style="color:var(--tx)">Why it matters:</strong> Hill Valley's SNF discharges are the pipeline. Every patient leaving a HV facility is a TCM candidate. Reduces readmissions, improves CMS star ratings, and generates significant per-patient revenue.</li>
+          <li><span style="color:var(--t)">›</span><strong style="color:var(--tx)">Model:</strong> Hire or partner with NP/PA group to cover all 39 facilities. CRM tracks every discharge and triggers TCM outreach within 2 business days.</li>
+          <li><span style="color:var(--t)">›</span><strong style="color:var(--tx)">Payer:</strong> Medicare Part B — no prior authorization required. Straightforward billing via affiliated medical group or telehealth NP.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- CCM -->
+    <div class="anc-card" style="border-top:3px solid var(--b)">
+      <div class="anc-header" style="background:rgba(61,111,181,.06)">
+        <div class="anc-icon" style="color:var(--b)">♥</div>
+        <div>
+          <div class="anc-name">CCM</div>
+          <div class="anc-full" style="color:var(--b)">CHRONIC CARE MANAGEMENT</div>
+        </div>
+      </div>
+      <div class="anc-body">
+        <div class="anc-row">
+          <div class="anc-stat"><div class="anc-stat-v" style="color:var(--b)">$62</div><div class="anc-stat-l">CPT 99490 (20 min/mo)</div></div>
+          <div class="anc-stat"><div class="anc-stat-v" style="color:var(--b)">$131</div><div class="anc-stat-l">CPT 99487 (Complex CCM)</div></div>
+          <div class="anc-stat"><div class="anc-stat-v" style="color:var(--g)">$3.2M+</div><div class="anc-stat-l">Est. Annual Revenue (HV)</div></div>
+          <div class="anc-stat"><div class="anc-stat-v" style="color:var(--b)">2+ chronic</div><div class="anc-stat-l">Conditions Required</div></div>
+        </div>
+        <ul class="anc-items">
+          <li><span style="color:var(--b)">›</span><strong style="color:var(--tx)">What it is:</strong> Monthly care management for Medicare patients with 2+ chronic conditions — care plan creation, 20+ minutes of non-face-to-face care coordination per month.</li>
+          <li><span style="color:var(--b)">›</span><strong style="color:var(--tx)">Why it matters:</strong> SNF residents are nearly universally CCM-eligible (diabetes, CHF, COPD, hypertension). This is recurring monthly revenue billed on existing census — no additional visits required.</li>
+          <li><span style="color:var(--b)">›</span><strong style="color:var(--tx)">Model:</strong> Deploy care coordination software (Prevounce, WellSky) in all 39 facilities. Train existing nursing staff on documentation. Bill through affiliated medical group.</li>
+          <li><span style="color:var(--b)">›</span><strong style="color:var(--tx)">Payer:</strong> Medicare Part B, Medicaid (in most states), and commercial. Monthly recurring. High retention — patients enrolled stay enrolled.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- RPM -->
+    <div class="anc-card" style="border-top:3px solid var(--tl)">
+      <div class="anc-header" style="background:rgba(42,191,176,.06)">
+        <div class="anc-icon" style="color:var(--tl)">📡</div>
+        <div>
+          <div class="anc-name">RPM</div>
+          <div class="anc-full" style="color:var(--tl)">REMOTE PATIENT MONITORING</div>
+        </div>
+      </div>
+      <div class="anc-body">
+        <div class="anc-row">
+          <div class="anc-stat"><div class="anc-stat-v" style="color:var(--tl)">$54</div><div class="anc-stat-l">CPT 99453 (Setup)</div></div>
+          <div class="anc-stat"><div class="anc-stat-v" style="color:var(--tl)">$48</div><div class="anc-stat-l">CPT 99457 (Monthly Mgmt)</div></div>
+          <div class="anc-stat"><div class="anc-stat-v" style="color:var(--g)">$2.1M+</div><div class="anc-stat-l">Est. Annual Revenue (HV)</div></div>
+          <div class="anc-stat"><div class="anc-stat-v" style="color:var(--tl)">16 days</div><div class="anc-stat-l">Min. Data Days/Month</div></div>
+        </div>
+        <ul class="anc-items">
+          <li><span style="color:var(--tl)">›</span><strong style="color:var(--tx)">What it is:</strong> Wearable/device-based monitoring of vitals (BP, weight, O2, glucose) with clinical review and alerts. Billed monthly per enrolled patient.</li>
+          <li><span style="color:var(--tl)">›</span><strong style="color:var(--tx)">Why it matters:</strong> Prevents acute deterioration and hospitalizations — directly improving Hill Valley's quality metrics and VBP scores. Also generates standalone revenue from both inpatient and post-discharge patients.</li>
+          <li><span style="color:var(--tl)">›</span><strong style="color:var(--tx)">Model:</strong> Partner with RPM platform (Medically Home, Current Health, or BioIntelliSense). Deploy in all 39 facilities. Extend to TCM patients post-discharge.</li>
+          <li><span style="color:var(--tl)">›</span><strong style="color:var(--tx)">Payer:</strong> Medicare Part B (CPT 99453–99458 and 99091). High reimbursement, low administrative burden. Works for both in-facility and community-dwelling patients.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- INFUSION -->
+    <div class="anc-card" style="border-top:3px solid var(--pk)">
+      <div class="anc-header" style="background:rgba(196,82,120,.06)">
+        <div class="anc-icon" style="color:var(--pk)">💉</div>
+        <div>
+          <div class="anc-name">Infusion Therapy</div>
+          <div class="anc-full" style="color:var(--pk)">IN-FACILITY IV INFUSION SERVICES</div>
+        </div>
+      </div>
+      <div class="anc-body">
+        <div class="anc-row">
+          <div class="anc-stat"><div class="anc-stat-v" style="color:var(--pk)">$800</div><div class="anc-stat-l">Avg. Revenue per Infusion Day</div></div>
+          <div class="anc-stat"><div class="anc-stat-v" style="color:var(--pk)">$1,800</div><div class="anc-stat-l">Avg. Complex Infusion (IVIG)</div></div>
+          <div class="anc-stat"><div class="anc-stat-v" style="color:var(--g)">$4.5M+</div><div class="anc-stat-l">Est. Annual Revenue (HV)</div></div>
+          <div class="anc-stat"><div class="anc-stat-v" style="color:var(--pk)">$0</div><div class="anc-stat-l">Transport Cost (vs. Hospital)</div></div>
+        </div>
+        <ul class="anc-items">
+          <li><span style="color:var(--pk)">›</span><strong style="color:var(--tx)">What it is:</strong> On-site IV therapy including antibiotics (OPAT), IVIG, hydration, biologics, and iron infusions. Hill Valley already lists IV Therapy as a skilled nursing service — this formalizes and monetizes it.</li>
+          <li><span style="color:var(--pk)">›</span><strong style="color:var(--tx)">Why it matters:</strong> Infusion patients requiring hospital outpatient visits are a massive readmission risk. Delivering infusions in-facility keeps patients safe, eliminates transport costs, and generates per-treatment revenue.</li>
+          <li><span style="color:var(--pk)">›</span><strong style="color:var(--tx)">Model:</strong> Partner with or acquire an infusion pharmacy / home infusion company. Designate infusion-capable rooms in each HV facility. Train RNs on IV administration protocols.</li>
+          <li><span style="color:var(--pk)">›</span><strong style="color:var(--tx)">Payer:</strong> Medicare Part A (included in SNF per diem) + Part B for community patients. Medicare Advantage and commercial for outpatient infusion. High per-treatment margin, especially for IVIG and biologics.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- BEHAVIORAL HEALTH / PSYCHIATRY -->
+    <div class="anc-card" style="border-top:3px solid var(--v)">
+      <div class="anc-header" style="background:rgba(123,92,240,.06)">
+        <div class="anc-icon" style="color:var(--v)">🧠</div>
+        <div>
+          <div class="anc-name">Behavioral Health</div>
+          <div class="anc-full" style="color:var(--v)">GERI-PSYCH & PSYCHOLOGY PROGRAM</div>
+        </div>
+      </div>
+      <div class="anc-body">
+        <div class="anc-row">
+          <div class="anc-stat"><div class="anc-stat-v" style="color:var(--v)">$180</div><div class="anc-stat-l">Avg. Psych Visit Revenue</div></div>
+          <div class="anc-stat"><div class="anc-stat-v" style="color:var(--v)">$95</div><div class="anc-stat-l">Avg. Psychology Follow-Up</div></div>
+          <div class="anc-stat"><div class="anc-stat-v" style="color:var(--g)">$3.8M+</div><div class="anc-stat-l">Est. Annual Revenue (HV)</div></div>
+          <div class="anc-stat"><div class="anc-stat-v" style="color:var(--v)">#1</div><div class="anc-stat-l">Unmet Need in SNFs</div></div>
+        </div>
+        <ul class="anc-items">
+          <li><span style="color:var(--v)">›</span><strong style="color:var(--tx)">What it is:</strong> On-site geriatric psychiatry and psychology services for SNF and memory care residents — medication management, individual therapy, behavioral interventions for dementia.</li>
+          <li><span style="color:var(--v)">›</span><strong style="color:var(--tx)">Why it matters:</strong> Hill Valley's Memory Care line already serves the behavioral health population. Adding a formal psych program captures significant unbilled revenue, improves quality metrics, and reduces use of unnecessary psychotropic medications.</li>
+          <li><span style="color:var(--v)">›</span><strong style="color:var(--tx)">Model:</strong> Contract with a geri-psych group (or acquire one) to provide weekly coverage at all 39 facilities. Billing through the group's medical license, not the facility.</li>
+          <li><span style="color:var(--v)">›</span><strong style="color:var(--tx)">Payer:</strong> Medicare Part B. High-frequency billing (weekly visits are appropriate and billable for most SNF residents). Strong margin with minimal facility overhead.</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Ancillary Revenue Summary Table -->
+  <div class="card" style="border-top:2px solid var(--t);margin-bottom:22px">
+    <div class="ctit" style="color:var(--t)">Ancillary Revenue Summary — 39-Facility Portfolio</div>
+    <div class="roi-note"><span>Assumption: </span>20% resident penetration per program across 39 facilities (~4,680 total residents). Medicare reimbursement rates used. Actual revenue will vary by payer mix and program maturity.</div>
+    <div style="overflow-x:auto"><table><thead><tr><th>Program</th><th>CPT / Billing Basis</th><th>Avg. Rev./Patient/Mo</th><th>Eligible Residents (20%)</th><th>Est. Annual Revenue</th><th>Margin</th><th>Time to Launch</th></tr></thead><tbody>
+      <tr><td style="font-weight:600;color:var(--tx)">TCM</td><td style="color:var(--mu);font-size:10px">CPT 99495/99496 — per discharge</td><td style="color:var(--t);font-weight:700">$250–$320 per discharge</td><td style="color:var(--su)">~70 discharges/mo (HV)</td><td style="color:var(--g);font-weight:700">$1.8M–$2.7M</td><td style="color:var(--b)">60–70%</td><td style="font-size:10px;color:var(--su)">60–90 days</td></tr>
+      <tr><td style="font-weight:600;color:var(--tx)">CCM</td><td style="color:var(--mu);font-size:10px">CPT 99490/99487 — monthly per patient</td><td style="color:var(--b);font-weight:700">$62–$131/month</td><td style="color:var(--su)">~936 enrolled residents</td><td style="color:var(--g);font-weight:700">$2.5M–$3.8M</td><td style="color:var(--b)">55–65%</td><td style="font-size:10px;color:var(--su)">90–120 days</td></tr>
+      <tr><td style="font-weight:600;color:var(--tx)">RPM</td><td style="color:var(--mu);font-size:10px">CPT 99453/99457/99458 — monthly</td><td style="color:var(--tl);font-weight:700">$100–$150/month</td><td style="color:var(--su)">~936 enrolled</td><td style="color:var(--g);font-weight:700">$1.6M–$2.5M</td><td style="color:var(--b)">50–60%</td><td style="font-size:10px;color:var(--su)">90–120 days</td></tr>
+      <tr><td style="font-weight:600;color:var(--tx)">Infusion Therapy</td><td style="color:var(--mu);font-size:10px">Medicare Part B / Commercial — per treatment</td><td style="color:var(--pk);font-weight:700">$800–$1,800 per session</td><td style="color:var(--su)">~150 active infusion Rx/mo</td><td style="color:var(--g);font-weight:700">$3.5M–$5.5M</td><td style="color:var(--b)">45–55%</td><td style="font-size:10px;color:var(--su)">4–6 months</td></tr>
+      <tr><td style="font-weight:600;color:var(--tx)">Behavioral Health</td><td style="color:var(--mu);font-size:10px">Medicare Part B — per visit</td><td style="color:var(--v);font-weight:700">$120–$180 per visit</td><td style="color:var(--su)">~936 eligible (weekly visits)</td><td style="color:var(--g);font-weight:700">$3.2M–$4.5M</td><td style="color:var(--b)">55–65%</td><td style="font-size:10px;color:var(--su)">3–4 months</td></tr>
+      <tr style="background:rgba(200,146,58,.06)"><td style="font-weight:700;color:var(--t)">TOTAL COMBINED</td><td style="color:var(--mu);font-size:10px">All programs at 20% penetration</td><td style="color:var(--t);font-weight:700">—</td><td style="color:var(--su)">—</td><td style="color:var(--g);font-weight:700;font-size:14px">$12.6M–$19M/yr</td><td style="color:var(--g);font-weight:700">55–65%</td><td style="font-size:10px;color:var(--t)">12 months to full roll</td></tr>
+    </tbody></table></div>
+  </div>
+
+  <!-- Launch sequencing -->
+  <div class="card" style="border-top:2px solid var(--b)">
+    <div class="ctit" style="color:var(--b)">Ancillary Launch Sequencing — CGO Execution Plan</div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px">
+      <div style="background:var(--sf);border:1px solid var(--br);border-radius:9px;padding:14px;border-left:3px solid var(--v)"><div style="font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--v);margin-bottom:6px;letter-spacing:.1em">MONTH 1–2 · LAUNCH FIRST</div><div style="font-size:13px;font-weight:600;color:var(--tx);margin-bottom:5px">Behavioral Health</div><p style="font-size:11px;color:var(--mu);line-height:1.55">Lowest infrastructure cost. Contract with existing geri-psych group. Immediate Medicare Part B billing. Every HV facility has eligible residents today.</p></div>
+      <div style="background:var(--sf);border:1px solid var(--br);border-radius:9px;padding:14px;border-left:3px solid var(--t)"><div style="font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--t);margin-bottom:6px;letter-spacing:.1em">MONTH 2–3 · HIGHEST MARGIN</div><div style="font-size:13px;font-weight:600;color:var(--tx);margin-bottom:5px">TCM Program</div><p style="font-size:11px;color:var(--mu);line-height:1.55">Leverage existing discharge workflow. Hire or contract 2–3 NPs. Deploy CRM discharge tracker. $250+ per patient, high frequency, directly reduces readmissions.</p></div>
+      <div style="background:var(--sf);border:1px solid var(--br);border-radius:9px;padding:14px;border-left:3px solid var(--b)"><div style="font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--b);margin-bottom:6px;letter-spacing:.1em">MONTH 3–4 · RECURRING REVENUE</div><div style="font-size:13px;font-weight:600;color:var(--tx);margin-bottom:5px">CCM Program</div><p style="font-size:11px;color:var(--mu);line-height:1.55">Deploy care management software. Train nursing staff. Bill monthly — every enrolled resident = monthly recurring revenue. Highest long-term LTV per patient.</p></div>
+      <div style="background:var(--sf);border:1px solid var(--br);border-radius:9px;padding:14px;border-left:3px solid var(--tl)"><div style="font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--tl);margin-bottom:6px;letter-spacing:.1em">MONTH 4–5 · TECH-ENABLED</div><div style="font-size:13px;font-weight:600;color:var(--tx);margin-bottom:5px">RPM Rollout</div><p style="font-size:11px;color:var(--mu);line-height:1.55">Partner with RPM vendor. Deploy devices in highest-acuity facilities first. CCM and RPM patients largely overlap — combine billing for maximum per-patient revenue.</p></div>
+      <div style="background:var(--sf);border:1px solid var(--br);border-radius:9px;padding:14px;border-left:3px solid var(--pk)"><div style="font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--pk);margin-bottom:6px;letter-spacing:.1em">MONTH 5–7 · HIGHEST REVENUE</div><div style="font-size:13px;font-weight:600;color:var(--tx);margin-bottom:5px">Infusion Therapy</div><p style="font-size:11px;color:var(--mu);line-height:1.55">Requires most infrastructure — infusion pharmacy partnership, RN training, designated infusion space. Highest per-treatment revenue. Launch in top 10 facilities first, then roll to full portfolio.</p></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- STRATEGY -->
+<div id="pg-strategy" class="pg" style="padding-top:58px">
+<div class="wrap">
+  <div class="ey">Growth Strategy</div>
+  <h2>Four Vectors to Market Leadership</h2>
+  <p class="sub">Hill Valley's growth compounds across four coordinated vectors — revenue deepening within existing facilities, geographic expansion, referral network development, and strategic M&A — each building on the "People First" brand and 39-facility operational platform.</p>
+
+  <div class="strat-grid">
+    <div class="strat-card" style="border-top:2px solid var(--t)"><div class="strat-icon" style="color:var(--t)">◆</div><div class="strat-name">Revenue Deepening</div><ul class="strat-items"><li><span style="color:var(--t)">›</span>Roll out all 5 ancillary programs across 39 facilities — $12M–$19M new annual revenue</li><li><span style="color:var(--t)">›</span>Optimize PDPM documentation to maximize per-resident reimbursement</li><li><span style="color:var(--t)">›</span>Grow Medicare Advantage preferred network contracts in all 6 states</li><li><span style="color:var(--t)">›</span>Implement value-based care programs tied to quality metrics and star ratings</li><li><span style="color:var(--t)">›</span>Develop HV private-pay premium amenity packages for assisted living</li></ul></div>
+    <div class="strat-card" style="border-top:2px solid var(--b)"><div class="strat-icon" style="color:var(--b)">◈</div><div class="strat-name">Geographic Expansion</div><ul class="strat-items"><li><span style="color:var(--b)">›</span>Grow from 39 to 75+ facilities — prioritize existing state density first</li><li><span style="color:var(--b)">›</span>Add NC, SC, GA, and OH as Tier 1 expansion states</li><li><span style="color:var(--b)">›</span>Pursue both de novo developments and existing operator acquisitions</li><li><span style="color:var(--b)">›</span>Target facilities adjacent to existing HV clusters for operational efficiency</li><li><span style="color:var(--b)">›</span>Evaluate REIT sale-leaseback structures to accelerate capital deployment</li></ul></div>
+    <div class="strat-card" style="border-top:2px solid var(--g)"><div class="strat-icon" style="color:var(--g)">◉</div><div class="strat-name">Referral Network Development</div><ul class="strat-items"><li><span style="color:var(--g)">›</span>Build hospital system discharge coordinator relationships in every HV market</li><li><span style="color:var(--g)">›</span>Develop ACO REACH and Medicare Advantage preferred SNF agreements</li><li><span style="color:var(--g)">›</span>Create HV Physician Liaison team — dedicated to hospitalist and orthopedic referrals</li><li><span style="color:var(--g)">›</span>Develop post-surgical and cardiac rehab referral programs with local health systems</li><li><span style="color:var(--g)">›</span>Build employer-sponsored senior care navigator program</li></ul></div>
+    <div class="strat-card" style="border-top:2px solid var(--pk)"><div class="strat-icon" style="color:var(--pk)">◐</div><div class="strat-name">Brand &amp; Digital Growth</div><ul class="strat-items"><li><span style="color:var(--pk)">›</span>Build Hill Valley as the "hospitality-first" senior care brand nationally</li><li><span style="color:var(--pk)">›</span>Launch content marketing: "People First" stories, family guides, outcomes data</li><li><span style="color:var(--pk)">›</span>SEO ownership: "skilled nursing [city]" for every HV market</li><li><span style="color:var(--pk)">›</span>A Place for Mom and Caring.com premium listings in all markets</li><li><span style="color:var(--pk)">›</span>Family satisfaction program — NPS tracking and referral incentives</li></ul></div>
+  </div>
+
+  <div class="card" style="border-top:2px solid var(--b);margin-bottom:22px">
+    <div class="ctit" style="color:var(--b)">Hospital &amp; Referral Partner Strategy</div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:12px">
+      <div style="background:var(--sf);border:1px solid var(--br);border-radius:9px;padding:14px"><div style="font-size:8px;background:rgba(61,111,181,.12);color:var(--b);border:1px solid rgba(61,111,181,.3);border-radius:3px;padding:2px 7px;letter-spacing:.08em;display:inline-block;margin-bottom:8px">Primary Partner</div><div style="font-size:12px;font-weight:600;color:var(--tx);margin-bottom:4px">Hospital Discharge Planners</div><p style="font-size:11px;color:var(--mu);line-height:1.55">Dedicated HV Physician Liaison visits discharge coordinators at every hospital within 20 miles of an HV facility. Quarterly events. Real-time bed availability alerts.</p></div>
+      <div style="background:var(--sf);border:1px solid var(--br);border-radius:9px;padding:14px"><div style="font-size:8px;background:rgba(59,168,122,.12);color:var(--g);border:1px solid rgba(59,168,122,.3);border-radius:3px;padding:2px 7px;letter-spacing:.08em;display:inline-block;margin-bottom:8px">Payer Partner</div><div style="font-size:12px;font-weight:600;color:var(--tx);margin-bottom:4px">Medicare Advantage Plans</div><p style="font-size:11px;color:var(--mu);line-height:1.55">Preferred SNF network agreements with MA plans in all 6 states. Quality data submission drives network inclusion. VBP outcomes protect and grow MA volume.</p></div>
+      <div style="background:var(--sf);border:1px solid var(--br);border-radius:9px;padding:14px"><div style="font-size:8px;background:rgba(200,146,58,.12);color:var(--t);border:1px solid rgba(200,146,58,.3);border-radius:3px;padding:2px 7px;letter-spacing:.08em;display:inline-block;margin-bottom:8px">Value-Based</div><div style="font-size:12px;font-weight:600;color:var(--tx);margin-bottom:4px">ACO REACH Network</div><p style="font-size:11px;color:var(--mu);line-height:1.55">SNF-focused ACO REACH participation captures shared savings from complex chronic patients managed by Hill Valley's clinical teams across all facilities.</p></div>
+      <div style="background:var(--sf);border:1px solid var(--br);border-radius:9px;padding:14px"><div style="font-size:8px;background:rgba(123,92,240,.12);color:var(--v);border:1px solid rgba(123,92,240,.3);border-radius:3px;padding:2px 7px;letter-spacing:.08em;display:inline-block;margin-bottom:8px">Clinical</div><div style="font-size:12px;font-weight:600;color:var(--tx);margin-bottom:4px">Orthopedic &amp; Cardiac Surgery Groups</div><p style="font-size:11px;color:var(--mu);line-height:1.55">Joint replacement and cardiac surgery patients are Hill Valley's highest-value short-stay rehabilitation residents. Dedicated surgeon relationships = predictable high-acuity census.</p></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- DASHBOARD -->
+<div id="pg-dash" class="pg" style="padding-top:58px">
+<div class="wrap">
+  <div class="ey">Growth KPI Dashboard</div>
+  <h2>CRM-Connected Performance Command Center</h2>
+  <p class="sub">Every metric tied to a data source. Every ancillary program tracked from enrollment to billing. Every facility's performance visible at a glance — occupancy, census mix, ancillary penetration, and referral source attribution.</p>
+
+  <div class="sync-bar">
+    <div style="display:flex;align-items:center;gap:8px"><div class="sdot"></div><span class="slbl">CRM SYNC: LIVE</span><span class="ssrc">EHR · PointClickCare · Billing · Referral CRM · RPM Platform</span></div>
+    <div class="smeta"><div class="si"><div class="sl">FACILITIES TRACKED</div><div class="sv">39</div></div><div class="si"><div class="sl">ACTIVE STATES</div><div class="sv">6</div></div><div class="si"><div class="sl">ANCILLARY PROGRAMS</div><div class="sv">5</div></div></div>
+  </div>
+
+  <div class="metgrid">
+    <div class="met"><div class="mbar" style="background:var(--t)"></div><div class="mlbl">PORTFOLIO FACILITIES</div><div class="mval">39</div><div class="mch" style="color:var(--t)">Target: 75+</div><div class="msub">by 2029</div></div>
+    <div class="met"><div class="mbar" style="background:var(--b)"></div><div class="mlbl">PORTFOLIO OCCUPANCY</div><div class="mval">~82%</div><div class="mch" style="color:var(--b)">Target: 90%+</div><div class="msub">across all facilities</div></div>
+    <div class="met"><div class="mbar" style="background:var(--g)"></div><div class="mlbl">ANCILLARY REVENUE</div><div class="mval">$2.1M</div><div class="mch" style="color:var(--g)">Target: $15M+</div><div class="msub">rolling 12 months</div></div>
+    <div class="met"><div class="mbar" style="background:var(--t)"></div><div class="mlbl">CCM ENROLLED</div><div class="mval">~180</div><div class="mch" style="color:var(--t)">Target: 936+</div><div class="msub">residents (20% penetration)</div></div>
+    <div class="met"><div class="mbar" style="background:var(--tl)"></div><div class="mlbl">RPM DEVICES ACTIVE</div><div class="mval">~60</div><div class="mch" style="color:var(--tl)">Target: 936+</div><div class="msub">enrolled residents</div></div>
+    <div class="met"><div class="mbar" style="background:var(--pk)"></div><div class="mlbl">ACTIVE INFUSION Rx</div><div class="mval">~25/mo</div><div class="mch" style="color:var(--pk)">Target: 150+/mo</div><div class="msub">across portfolio</div></div>
+    <div class="met"><div class="mbar" style="background:var(--v)"></div><div class="mlbl">BH VISITS / MONTH</div><div class="mval">~140</div><div class="mch" style="color:var(--v)">Target: 800+</div><div class="msub">geri-psych + psychology</div></div>
+    <div class="met"><div class="mbar" style="background:var(--b)"></div><div class="mlbl">ACTIVE REFERRAL SOURCES</div><div class="mval">~85</div><div class="mch" style="color:var(--b)">Target: 350+</div><div class="msub">hospitals, surgeons, PCPs</div></div>
+  </div>
+
+  <div class="g2" style="margin-bottom:22px">
+    <div class="card" style="border-top:2px solid var(--t)"><div class="ctit" style="color:var(--t)">Revenue per Facility — Core vs. Ancillary ($M)</div><div style="position:relative;height:200px"><canvas id="revChart"></canvas></div></div>
+    <div class="card" style="border-top:2px solid var(--b)"><div class="ctit" style="color:var(--b)">Facility Portfolio Growth — 2025–2029</div><div style="position:relative;height:200px"><canvas id="facChart"></canvas></div></div>
+  </div>
+
+  <div class="card" style="border-top:2px solid var(--t);margin-bottom:22px">
+    <div class="ctit" style="color:var(--t)">Ancillary Program ROI — Per Facility</div>
+    <div class="roi-note"><span>CGO Standard: </span>Every ancillary program evaluated on revenue per facility per year, launch cost, time to break-even, and impact on CMS star rating. No program launched without full financial model and compliance review.</div>
+    <div style="overflow-x:auto"><table><thead><tr><th>Program</th><th>Launch Cost/Facility</th><th>Rev./Facility/Yr</th><th>Break-Even</th><th>Star Rating Impact</th><th>Priority</th></tr></thead><tbody id="roi-el"></tbody></table></div>
+  </div>
+
+  <div class="card" style="border-top:2px solid var(--v)">
+    <div class="ctit" style="color:var(--v)">Full KPI Target Framework — 2025 → 2029</div>
+    <div style="overflow-x:auto"><table><thead><tr><th>KPI</th><th>Category</th><th>Source</th><th>2025</th><th>2027</th><th>2029</th></tr></thead><tbody>
+      <tr><td style="font-weight:600;color:var(--tx)">Portfolio Facilities</td><td style="color:var(--b);font-family:'JetBrains Mono',monospace;font-size:9px">Growth</td><td style="color:#3a5a78;font-size:10px">Operations</td><td>39</td><td>58</td><td style="color:var(--t);font-weight:700">75+</td></tr>
+      <tr><td style="font-weight:600;color:var(--tx)">Portfolio Occupancy</td><td style="color:var(--b);font-family:'JetBrains Mono',monospace;font-size:9px">Operational</td><td style="color:#3a5a78;font-size:10px">PointClickCare</td><td>82%</td><td>87%</td><td style="color:var(--t);font-weight:700">91%</td></tr>
+      <tr><td style="font-weight:600;color:var(--tx)">Ancillary Revenue</td><td style="color:var(--b);font-family:'JetBrains Mono',monospace;font-size:9px">Financial</td><td style="color:#3a5a78;font-size:10px">Billing System</td><td>$2.1M</td><td>$9M</td><td style="color:var(--t);font-weight:700">$18M+</td></tr>
+      <tr><td style="font-weight:600;color:var(--tx)">CCM Enrolled Residents</td><td style="color:var(--b);font-family:'JetBrains Mono',monospace;font-size:9px">Ancillary</td><td style="color:#3a5a78;font-size:10px">CCM Platform</td><td>180</td><td>650</td><td style="color:var(--t);font-weight:700">1,200+</td></tr>
+      <tr><td style="font-weight:600;color:var(--tx)">RPM Devices Active</td><td style="color:var(--b);font-family:'JetBrains Mono',monospace;font-size:9px">Ancillary</td><td style="color:#3a5a78;font-size:10px">RPM Platform</td><td>60</td><td>500</td><td style="color:var(--t);font-weight:700">1,000+</td></tr>
+      <tr><td style="font-weight:600;color:var(--tx)">Active Referral Sources</td><td style="color:var(--b);font-family:'JetBrains Mono',monospace;font-size:9px">BD</td><td style="color:#3a5a78;font-size:10px">CRM</td><td>85</td><td>200</td><td style="color:var(--t);font-weight:700">350+</td></tr>
+      <tr><td style="font-weight:600;color:var(--tx)">30-Day Readmission Rate</td><td style="color:var(--b);font-family:'JetBrains Mono',monospace;font-size:9px">Quality</td><td style="color:#3a5a78;font-size:10px">CMS / EHR</td><td>Baseline</td><td>–12%</td><td style="color:var(--t);font-weight:700">–20%</td></tr>
+      <tr><td style="font-weight:600;color:var(--tx)">Avg CMS Star Rating</td><td style="color:var(--b);font-family:'JetBrains Mono',monospace;font-size:9px">Quality</td><td style="color:#3a5a78;font-size:10px">CMS Compare</td><td>Baseline</td><td>+0.5★</td><td style="color:var(--t);font-weight:700">+1.0★</td></tr>
+    </tbody></table></div>
+  </div>
+</div>
+</div>
+
+<!-- SALES TEAM -->
+<div id="pg-sales" class="pg" style="padding-top:58px">
+<div class="wrap">
+  <div class="ey">Sales &amp; Business Development Team</div>
+  <h2>Build the Commercial Engine That Fills Every Bed</h2>
+  <p class="sub">In post-acute care, BD is everything. The CGO builds the team that drives census through hospital discharge relationships, physician liaison programs, ancillary program sales, and the referral partnerships that make Hill Valley the first call when a case manager needs a SNF bed.</p>
+
+  <div class="co-card" style="border-left-color:var(--b);border-color:rgba(61,111,181,.35)">
+    <div class="co-bdg" style="color:var(--b);background:rgba(61,111,181,.1);border-color:rgba(61,111,181,.22)">CGO BD LEADERSHIP MANDATE</div>
+    <p class="co-txt" style="font-style:normal">The CGO owns <strong style="color:var(--b)">census, occupancy, and ancillary revenue</strong> — not just strategy. That means building a best-in-class BD team, deploying CRM infrastructure, setting occupancy targets by facility, and ensuring every hospital within 20 miles of every Hill Valley facility has a dedicated relationship with an HV liaison.</p>
+  </div>
+
+  <div class="card" style="border-top:2px solid var(--b);margin-bottom:22px">
+    <div class="ctit" style="color:var(--b)">BD Organization Structure — Target State</div>
+    <div id="sales-org-el"></div>
+  </div>
+
+  <div class="card" style="border-top:2px solid var(--t);margin-bottom:22px">
+    <div class="ctit" style="color:var(--t)">Census & BD Performance Metrics</div>
+    <div style="overflow-x:auto"><table><thead><tr><th>Metric</th><th>Current</th><th>Target</th><th>CGO Lever</th></tr></thead><tbody>
+      <tr><td style="font-weight:600;color:var(--tx)">Portfolio Occupancy</td><td style="color:var(--mu)">~82%</td><td style="color:var(--t);font-weight:700">91%+</td><td style="font-size:10px">Physician liaison + MA contracts + ancillary program pull-through</td></tr>
+      <tr><td style="font-weight:600;color:var(--tx)">Hospital Referral Sources (active)</td><td style="color:var(--mu)">~85</td><td style="color:var(--t);font-weight:700">350+</td><td style="font-size:10px">Dedicated Physician Liaison team in every HV market</td></tr>
+      <tr><td style="font-weight:600;color:var(--tx)">MA Plan Preferred Agreements</td><td style="color:var(--mu)">~8</td><td style="color:var(--t);font-weight:700">30+</td><td style="font-size:10px">Payer Relations Director + quality metrics submission</td></tr>
+      <tr><td style="font-weight:600;color:var(--tx)">Avg Bed Days to Fill (post-discharge)</td><td style="color:var(--mu)">~4.5 days</td><td style="color:var(--t);font-weight:700">&lt;2 days</td><td style="font-size:10px">CRM admission pipeline + pre-admission BD outreach</td></tr>
+      <tr><td style="font-weight:600;color:var(--tx)">Short-Stay Medicare Mix %</td><td style="color:var(--mu)">~28%</td><td style="color:var(--t);font-weight:700">38%+</td><td style="font-size:10px">Orthopedic + cardiac surgical referral program</td></tr>
+      <tr><td style="font-weight:600;color:var(--tx)">Ancillary Program Penetration</td><td style="color:var(--mu)">~4%</td><td style="color:var(--t);font-weight:700">20%+</td><td style="font-size:10px">Dedicated ancillary program managers in each facility</td></tr>
+    </tbody></table></div>
+  </div>
+
+  <div class="card" style="border-top:2px solid var(--g);margin-bottom:22px">
+    <div class="ctit" style="color:var(--g)">BD Team Hiring Plan</div>
+    <div class="hire-grid">
+      <div class="hire"><div class="hiret"><div class="hiren">VP of Business Development</div><div class="hirew" style="color:var(--t);background:rgba(200,146,58,.12);border:1px solid rgba(200,146,58,.3)">Hire #1</div></div><p class="hired">Owns all census-driving activities nationally. SNF/LTC BD experience required. Manages regional liaisons and payer relations. Reports directly to CGO.</p></div>
+      <div class="hire"><div class="hiret"><div class="hiren">Regional Physician Liaisons (×6)</div><div class="hirew" style="color:var(--b);background:rgba(61,111,181,.12);border:1px solid rgba(61,111,181,.3)">Phase I</div></div><p class="hired">One per state (MD, NV, TN, VA, WA, WV). Covers every hospital within 20 miles of an HV facility. Former SNF admissions directors or healthcare sales reps preferred.</p></div>
+      <div class="hire"><div class="hiret"><div class="hiren">Ancillary Program Coordinators</div><div class="hirew" style="color:var(--g);background:rgba(59,168,122,.12);border:1px solid rgba(59,168,122,.3)">Phase I</div></div><p class="hired">One per 8–10 facilities. Drive enrollment in TCM, CCM, RPM, and Behavioral Health programs. Clinical background (RN or LPN) with billing knowledge preferred.</p></div>
+      <div class="hire"><div class="hiret"><div class="hiren">Payer Relations Director</div><div class="hirew" style="color:var(--t);background:rgba(200,146,58,.12);border:1px solid rgba(200,146,58,.3)">Immediate</div></div><p class="hired">Owns all MA plan contract negotiations, managed care credentialing, and ACO REACH strategy across all 6 states. Manages rate and quality metric submissions.</p></div>
+      <div class="hire"><div class="hiret"><div class="hiren">Marketing &amp; Digital Manager</div><div class="hirew" style="color:var(--pk);background:rgba(196,82,120,.12);border:1px solid rgba(196,82,120,.3)">Phase I</div></div><p class="hired">Owns Hill Valley's digital presence — SEO for each facility market, A Place for Mom listings, family-facing content, and reputation management across all 39 locations.</p></div>
+    </div>
+  </div>
+
+  <div style="background:linear-gradient(135deg,#0d1820,#07080A);border:1px solid var(--br);border-radius:12px;padding:22px 28px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.18em;color:var(--t);margin-bottom:14px">BD &amp; CENSUS INCENTIVE STRUCTURE</div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px">
+      <div style="border-left:2px solid var(--t);padding-left:12px"><div style="font-family:'JetBrains Mono',monospace;font-size:8px;color:var(--t);margin-bottom:4px;letter-spacing:.07em">OCCUPANCY BONUS</div><div style="font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:700;color:var(--tx);margin-bottom:4px">Per %pt</div><p style="font-size:11px;color:var(--mu);line-height:1.5">Liaisons earn quarterly bonuses for every percentage point of occupancy gained in their assigned facilities above baseline.</p></div>
+      <div style="border-left:2px solid var(--b);padding-left:12px"><div style="font-family:'JetBrains Mono',monospace;font-size:8px;color:var(--b);margin-bottom:4px;letter-spacing:.07em">MA CONTRACT BONUS</div><div style="font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:700;color:var(--tx);margin-bottom:4px">Per deal</div><p style="font-size:11px;color:var(--mu);line-height:1.5">Payer Relations Director earns a significant bonus for each new MA preferred network agreement signed — immediately impacts census and revenue.</p></div>
+      <div style="border-left:2px solid var(--g);padding-left:12px"><div style="font-family:'JetBrains Mono',monospace;font-size:8px;color:var(--g);margin-bottom:4px;letter-spacing:.07em">ANCILLARY ENROLLMENT</div><div style="font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:700;color:var(--tx);margin-bottom:4px">Per patient</div><p style="font-size:11px;color:var(--mu);line-height:1.5">Ancillary coordinators earn per-enrollment bonuses for TCM, CCM, and RPM program sign-ups — aligning compensation with the revenue they directly generate.</p></div>
+      <div style="border-left:2px solid var(--tl);padding-left:12px"><div style="font-family:'JetBrains Mono',monospace;font-size:8px;color:var(--tl);margin-bottom:4px;letter-spacing:.07em">READMISSION REDUCTION</div><div style="font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:700;color:var(--tx);margin-bottom:4px">Team bonus</div><p style="font-size:11px;color:var(--mu);line-height:1.5">Facility-level team bonuses when 30-day readmission rates drop — aligning BD and clinical teams on quality outcomes that drive reimbursement and occupancy.</p></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- LIVE M&A -->
+<div id="pg-acq" class="pg" style="padding-top:58px">
+<div class="wrap">
+  <div class="ey">Strategic Acquisitions — Live Market Intelligence</div>
+  <h2>Current Targets &amp; Active Deal Flow</h2>
+  <p class="sub">Real-time SNF and senior care M&A intelligence as of April 2026. Hill Valley's growth from 39 to 75+ facilities requires a disciplined acquisition strategy — targeting operators in existing states for density, adjacent states for expansion, and ancillary service companies that unlock revenue across the entire portfolio.</p>
+
+  <div class="pulse-bar">
+    <div style="display:flex;align-items:center;gap:8px"><div class="pdot"></div><span class="plbl">SNF M&A MARKET: HIGHLY ACTIVE</span></div>
+    <div class="pstats">
+      <div class="pi"><div class="pl">Q1 2026 SNF DEALS</div><div class="pv">22 transactions — highest Q1 in 5 years</div></div>
+      <div class="pi"><div class="pl">VALUATIONS</div><div class="pv">SNF CON states: 11×–14× EBITDA</div></div>
+      <div class="pi"><div class="pl">HV TARGET STATES</div><div class="pv">VA, TN density + NC/SC expansion</div></div>
+    </div>
+  </div>
+
+  <div class="card" style="border-top:2px solid var(--t);margin-bottom:22px">
+    <div class="ctit" style="color:var(--t)">Tier 1 — Immediate Acquisition Opportunities</div>
+    <div style="font-size:10px;color:var(--mu);margin-bottom:16px;padding:8px 12px;background:rgba(200,146,58,.05);border:1px solid rgba(200,146,58,.18);border-radius:6px">Active deal flow or white space created by recent transactions. Hill Valley should evaluate within 60–90 days.</div>
+    <div id="t1-el"></div>
+  </div>
+
+  <div class="card" style="border-top:2px solid var(--b);margin-bottom:22px">
+    <div class="ctit" style="color:var(--b)">Tier 2 — Strategic Watch List (6–18 Month Horizon)</div>
+    <div style="font-size:10px;color:var(--mu);margin-bottom:16px;padding:8px 12px;background:rgba(61,111,181,.05);border:1px solid rgba(61,111,181,.18);border-radius:6px">High-priority segments and markets where Hill Valley should build relationships and be positioned to move when timing is right.</div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:12px" id="t2-el"></div>
+  </div>
+
+  <div class="card" style="border-top:2px solid var(--t);margin-bottom:22px">
+    <div class="ctit" style="color:var(--t)">SNF &amp; Ancillary M&A Valuation Benchmarks</div>
+    <div style="overflow-x:auto"><table><thead><tr><th>Asset Type</th><th>EBITDA Multiple</th><th>Per Bed</th><th>Market Signal</th><th>HV Strategic Fit</th></tr></thead><tbody>
+      <tr><td style="font-weight:600;color:var(--tx)">SNF Portfolio (CON — VA/MD/WV)</td><td style="color:var(--t);font-weight:700">11×–14×</td><td style="color:var(--b)">$120K–$180K</td><td style="font-size:10px">Stable; institutional and operator demand high</td><td style="font-size:10px;color:#e0d8d0">Core HV states — density + ancillary scale</td></tr>
+      <tr><td style="font-weight:600;color:var(--tx)">SNF Portfolio (non-CON — TN/WA/NV)</td><td style="color:var(--t);font-weight:700">8×–10×</td><td style="color:var(--b)">$80K–$120K</td><td style="font-size:10px">Active; regional operators and PE buyers</td><td style="font-size:10px;color:#e0d8d0">Existing HV states — lower entry cost</td></tr>
+      <tr><td style="font-weight:600;color:var(--tx)">Distressed SNF (operator exit)</td><td style="color:var(--t);font-weight:700">3×–6×</td><td style="color:var(--b)">$40K–$80K</td><td style="font-size:10px">High volume — regulatory distress, staffing issues</td><td style="font-size:10px;color:#e0d8d0">HV turnaround model — People First rebrand</td></tr>
+      <tr><td style="font-weight:600;color:var(--tx)">Infusion Pharmacy / Home Infusion Co.</td><td style="color:var(--t);font-weight:700">5×–8×</td><td style="color:var(--b)">Rev. 0.5×–0.9×</td><td style="font-size:10px">Fragmented; consolidation by PE and health systems</td><td style="font-size:10px;color:#e0d8d0">Unlock infusion revenue across all 39 facilities</td></tr>
+      <tr><td style="font-weight:600;color:var(--tx)">RPM / Remote Monitoring Platform</td><td style="color:var(--t);font-weight:700">6×–10×</td><td style="color:var(--b)">Rev. 2×–4×</td><td style="font-size:10px">PE investment active; post-pandemic normalization</td><td style="font-size:10px;color:#e0d8d0">Technology moat + RPM revenue across portfolio</td></tr>
+      <tr><td style="font-weight:600;color:var(--tx)">Geri-Psych / Behavioral Health Group</td><td style="color:var(--t);font-weight:700">5×–8×</td><td style="color:var(--b)">Rev. 0.6×–0.9×</td><td style="font-size:10px">Fragmented; high demand, low supply of SNF-specialized groups</td><td style="font-size:10px;color:#e0d8d0">Instant behavioral health revenue across all HV facilities</td></tr>
+    </tbody></table></div>
+    <div class="valsource">Sources: Sherman & Roylance SNF Valuation Guide 2025 · Blueprint Healthcare Real Estate Q1 2026 · Skilled Nursing News Deal Tracker · Mertz Taggart Q4 2025 · Evans Senior Investments Transaction Reports</div>
+  </div>
+
+  <div class="action-dark">
+    <div class="albl">CGO M&A ACTION PLAN — NEXT 90 DAYS</div>
+    <div class="agrid" id="acq-action-el"></div>
+  </div>
+</div>
+</div>
+
+<!-- ROADMAP -->
+<div id="pg-road" class="pg" style="padding-top:58px">
+<div class="wrap">
+  <div class="ey">Strategic Roadmap</div>
+  <h2>Three-Phase Growth Execution Plan</h2>
+  <p class="sub">Built on Hill Valley's 39-facility foundation across 6 states, this roadmap phases growth through ancillary revenue maximization, portfolio expansion, and national brand leadership — "People First" at every stage.</p>
+
+  <div class="card" style="border-top:2px solid var(--t);margin-bottom:22px">
+    <div class="ctit" style="color:var(--t)">Revenue Growth — Core + Ancillary ($ Millions)</div>
+    <div style="position:relative;height:200px"><canvas id="roadChart"></canvas></div>
+  </div>
+
+  <div class="phase-card"><div class="ph" style="background:linear-gradient(90deg,rgba(200,146,58,.1),transparent);border-bottom:1px solid rgba(200,146,58,.2)"><div class="pnum" style="background:rgba(200,146,58,.12);border:2px solid var(--t);color:var(--t)">1</div><div><div class="ptag" style="color:var(--t)">Phase I · 2025–2026</div><div class="pname">Ancillary Launch &amp; Portfolio Deepening</div></div></div><div class="pb"><div class="ms"><div class="msdot" style="background:var(--t)"></div><div class="mstxt">Launch Behavioral Health program across all 39 facilities — Month 1</div></div><div class="ms"><div class="msdot" style="background:var(--t)"></div><div class="mstxt">Deploy TCM program with 3-5 dedicated NPs covering full portfolio</div></div><div class="ms"><div class="msdot" style="background:var(--t)"></div><div class="mstxt">Roll out CCM and RPM in top 15 facilities — CRM + device deployment</div></div><div class="ms"><div class="msdot" style="background:var(--t)"></div><div class="mstxt">Sign 2 new SNF acquisitions in existing states (VA and TN priority)</div></div><div class="ms"><div class="msdot" style="background:var(--t)"></div><div class="mstxt">Lift portfolio occupancy from 82% to 87% through physician liaison program</div></div></div></div>
+
+  <div class="phase-card"><div class="ph" style="background:linear-gradient(90deg,rgba(61,111,181,.1),transparent);border-bottom:1px solid rgba(61,111,181,.2)"><div class="pnum" style="background:rgba(61,111,181,.12);border:2px solid var(--b);color:var(--b)">2</div><div><div class="ptag" style="color:var(--b)">Phase II · 2026–2027</div><div class="pname">Portfolio Expansion &amp; Ancillary Scale</div></div></div><div class="pb"><div class="ms"><div class="msdot" style="background:var(--b)"></div><div class="mstxt">Scale to 58 facilities — enter NC and SC as new expansion states</div></div><div class="ms"><div class="msdot" style="background:var(--b)"></div><div class="mstxt">Full infusion therapy rollout across all facilities — pharmacy partnership</div></div><div class="ms"><div class="msdot" style="background:var(--b)"></div><div class="mstxt">CCM and RPM at full 20% penetration — $5M+ in recurring ancillary revenue</div></div><div class="ms"><div class="msdot" style="background:var(--b)"></div><div class="mstxt">Sign ACO REACH agreement and 20+ MA plan preferred network contracts</div></div><div class="ms"><div class="msdot" style="background:var(--b)"></div><div class="mstxt">Target $45M total revenue (core + ancillary)</div></div></div></div>
+
+  <div class="phase-card" style="margin-bottom:22px"><div class="ph" style="background:linear-gradient(90deg,rgba(59,168,122,.1),transparent);border-bottom:1px solid rgba(59,168,122,.2)"><div class="pnum" style="background:rgba(59,168,122,.12);border:2px solid var(--g);color:var(--g)">3</div><div><div class="ptag" style="color:var(--g)">Phase III · 2027–2029</div><div class="pname">Market Leadership &amp; Brand Dominance</div></div></div><div class="pb"><div class="ms"><div class="msdot" style="background:var(--g)"></div><div class="mstxt">75+ facilities — recognized brand in the Southeast and Mid-Atlantic</div></div><div class="ms"><div class="msdot" style="background:var(--g)"></div><div class="mstxt">Ancillary programs generating $18M+ annually — 25%+ of total revenue</div></div><div class="ms"><div class="msdot" style="background:var(--g)"></div><div class="mstxt">Hill Valley Analytics platform — proprietary outcomes data licensed externally</div></div><div class="ms"><div class="msdot" style="background:var(--g)"></div><div class="mstxt">REIT partnership or institutional recapitalization to accelerate Phase IV</div></div><div class="ms"><div class="msdot" style="background:var(--g)"></div><div class="mstxt">Target $75M+ total revenue — "People First" the nationally recognized SNF brand</div></div></div></div>
+
+  <div class="card" style="border-top:2px solid var(--v);margin-bottom:22px">
+    <div class="ctit" style="color:var(--v)">Investment Requirements by Initiative</div>
+    <div class="cap-grid">
+      <div class="cap"><div class="capl" style="color:var(--v)">BEHAVIORAL HEALTH LAUNCH</div><div class="capv">$200K–$400K</div><p class="capd">Contract with geri-psych group, billing setup, facility onboarding across all 39 locations</p></div>
+      <div class="cap"><div class="capl" style="color:var(--t)">TCM + CCM PROGRAM</div><div class="capv">$350K–$600K</div><p class="capd">NP hires or contractor fees, care management software, CRM discharge tracking, compliance</p></div>
+      <div class="cap"><div class="capl" style="color:var(--tl)">RPM DEPLOYMENT</div><div class="capv">$300K–$500K</div><p class="capd">Device procurement, RPM platform license, RN training, and ongoing monitoring infrastructure</p></div>
+      <div class="cap"><div class="capl" style="color:var(--pk)">INFUSION PROGRAM</div><div class="capv">$600K–$1.2M</div><p class="capd">Infusion pharmacy partnership, RN credentialing, designated infusion rooms, and formulary setup</p></div>
+      <div class="cap"><div class="capl" style="color:var(--b)">SNF ACQUISITIONS (per facility)</div><div class="capv">$3M–$15M</div><p class="capd">Per facility acquisition or lease assumption — distressed operators at lower end; stabilized at higher</p></div>
+      <div class="cap"><div class="capl" style="color:var(--g)">BD TEAM BUILD</div><div class="capv">$1.2M–$2M/yr</div><p class="capd">VP BD, 6 regional liaisons, ancillary coordinators, payer relations director, and marketing manager</p></div>
+    </div>
+  </div>
+
+  <div class="thesis"><div class="thlbl">CGO GROWTH THESIS</div><p class="thq">"Hill Valley Healthcare has built something rare — a portfolio of 39 facilities where hospitality and clinical excellence aren't in tension, they're the same thing. The CGO's job is to make that model generate $18M in new ancillary revenue, add 36 facilities, and make 'People First' the most trusted brand in post-acute care."</p><div class="thatr">— Chief Growth Officer, Hill Valley Healthcare · 2025</div></div>
+</div>
+</div>
+
+<script>
+var CB={};
+function goPg(id){
+  document.querySelectorAll('.pg').forEach(function(p){p.classList.remove('on')});
+  document.querySelectorAll('nav .nl button').forEach(function(b){b.classList.remove('on')});
+  var pg=document.getElementById('pg-'+id);
+  if(pg)pg.classList.add('on');
+  var nb=document.getElementById('nb-'+id);
+  if(nb)nb.classList.add('on');
+  window.scrollTo(0,0);
+  if(id==='dash'&&!CB.dash)buildDash();
+  if(id==='road'&&!CB.road)buildRoad();
+}
+
+var quals=[
+  {icon:'◆',c:'#C8923A',q:'SNF / Post-Acute Operations & Growth Leadership',v:'Extensive experience in skilled nursing, post-acute, or senior living operations — including census growth, PDPM optimization, and referral network development.',ctx:'Hill Valley supports 39 SNF and senior living communities across 6 states. The CGO must understand what drives occupancy, reimbursement, and quality metrics in each HV market — and know how to grow all three simultaneously.'},
+  {icon:'◈',c:'#3D6FB5',q:'Ancillary Revenue & Clinical Program Development',v:'Proven track record of launching and scaling ancillary clinical programs (TCM, CCM, RPM, infusion, behavioral health) within a post-acute or healthcare platform.',ctx:'TCM, CCM, RPM, Infusion, and Behavioral Health represent $12M–$19M in untapped annual revenue within Hill Valley\'s existing 39-facility portfolio. The CGO must have launched at least two of these programs at scale.'},
+  {icon:'◉',c:'#3BA87A',q:'M&A and Portfolio Growth',v:'Experience identifying, evaluating, and executing facility acquisitions, operational turnarounds, and management agreements within post-acute care.',ctx:"Hill Valley's path from 39 to 75+ facilities requires both strategic acquisitions and operational excellence. The CGO must know how to source deals, manage transitions, and build the brand in new markets."}
+];
+var resps=[
+  {icon:'◆',c:'#C8923A',nm:'Drive Revenue Per Facility — Ancillary Programs',v:'Lead the development and full-portfolio rollout of ancillary clinical programs that generate new revenue within existing facilities.',exec:['Launch Behavioral Health, TCM, CCM, RPM, and Infusion programs across all 39 facilities within 12 months','Own the ancillary revenue P&L — track enrollment, billing, and per-facility performance monthly','Partner with CFO on program compliance, billing infrastructure, and payer contracting for each ancillary line','Target $18M+ in new ancillary revenue by 2029 — 25% of total Hill Valley revenue']},
+  {icon:'◈',c:'#3D6FB5',nm:'Build Census & Drive Occupancy Growth',v:'Lead business development strategy — physician liaison, referral partnerships, payer contracting — to increase portfolio occupancy from 82% to 91%+.',exec:['Build dedicated Physician Liaison team — one per state covering every hospital within 20 miles of an HV facility','Negotiate Medicare Advantage preferred SNF network agreements in all 6 active states','Develop ACO REACH participation strategy for shared savings on complex SNF populations','Lead all census recovery programs at underperforming facilities — action plans within 30 days of taking ownership']},
+  {icon:'◉',c:'#3BA87A',nm:'Expand the Portfolio — Acquisitions & New Markets',v:'Source, evaluate, and execute facility acquisitions that grow Hill Valley from 39 to 75+ facilities across existing and new states.',exec:['Develop acquisition pipeline with 8–10 active targets at any given time — sourced from brokers, operators, and direct outreach','Lead due diligence, transition planning, and post-acquisition integration for every new facility','Enter NC and SC as new expansion states by 2027 — leveraging VA and TN operational infrastructure','Evaluate REIT sale-leaseback structures to recycle capital for accelerated acquisition pace']},
+  {icon:'◇',c:'#7B5CF0',nm:'Build Brand, Partnerships & Payer Strategy',v:'Position Hill Valley as the "People First" operator of choice in every market — through payer relationships, community partnerships, and brand investment.',exec:["Build HV's digital and community presence — SEO for each facility market, A Place for Mom premium listings, family-facing content","Develop hospital system co-marketing and quality partnership agreements that drive high-acuity referrals","Establish HV as preferred SNF partner for regional health systems' post-acute care networks","Lead all payer strategy: MA plan contracts, Medicaid managed care, and value-based care programs"]}
+];
+var qwins=[
+  {period:'Days 1–30',c:'#C8923A',items:['Audit all 39 facilities: occupancy, census mix, readmission rates, and current ancillary services','Map every hospital within 20 miles of every HV facility — BD opportunity sizing by market','Identify 3 fastest-to-launch ancillary programs — recommend to CEO with financial model','Review all existing MA and managed care contracts across 6 states']},
+  {period:'Days 31–60',c:'#3D6FB5',items:['Contract with geri-psych group for behavioral health coverage — launch in all 39 facilities','Hire VP of Business Development and initiate search for 6 regional physician liaisons','Deploy CRM — import all existing referral sources, admission records, and discharge data','Present ancillary revenue roadmap and 90-day launch plan to CEO and CFO']},
+  {period:'Days 61–90',c:'#3BA87A',items:['Launch TCM program — NPs covering HV discharge pipeline across full portfolio','Initiate conversations with 3–4 SNF acquisition targets in VA and TN','Sign first new MA plan preferred network agreement','Submit first CGO monthly report: occupancy, ancillary enrollments, referral pipeline']}
+];
+var salesOrg=[
+  {role:'VP of Business Development',rep:'CGO',scope:'Owns all census-driving activities and referral relationships nationally; manages regional liaison team and payer strategy',kpi:'Portfolio occupancy % + monthly admission volume',c:'#C8923A'},
+  {role:'Regional Physician Liaisons (×6)',rep:'VP of BD',scope:'One per state — covers all hospitals, surgical groups, and discharge coordinators within 20 miles of HV facilities in their state',kpi:'New referral source activations + monthly hospital admission volume',c:'#3D6FB5'},
+  {role:'Ancillary Program Coordinators (×4)',rep:'CGO / Clinical Ops',scope:'One per 8–10 facilities — drives TCM, CCM, RPM, and BH enrollment, manages billing documentation, and tracks program P&L',kpi:'Ancillary enrollment rate + revenue per enrolled patient',c:'#3BA87A'},
+  {role:'Payer Relations Director',rep:'CGO / CFO',scope:'Owns all MA plan negotiations, managed care credentialing, ACO REACH strategy, and value-based care contract development across 6 states',kpi:'MA plan contracts signed + payer mix optimization',c:'#C45278'},
+  {role:'Marketing & Digital Manager',rep:'CGO',scope:"Manages Hill Valley's digital presence, facility-level SEO, A Place for Mom/Caring.com listings, and family-facing brand content",kpi:'Organic search traffic + family inquiry conversion rate per facility',c:'#7B5CF0'}
+];
+var roiD=[
+  {d:'Behavioral Health Program',c:'$5K–$10K per facility',i:'$80K–$115K/yr/facility',be:'1–2 months',star:'Reduces chemical restraints — strong star rating impact',pr:'HIGH'},
+  {d:'TCM Program',c:'$8K–$15K setup (per NP)',i:'$45K–$70K/yr per 2.5 FTE',be:'2–3 months',star:'Readmission reduction — direct VBP improvement',pr:'HIGH'},
+  {d:'CCM Program',c:'$3K–$5K per facility (software)',i:'$55K–$85K/yr/facility',be:'3–4 months',star:'Chronic care outcomes — STAR measure improvement',pr:'HIGH'},
+  {d:'RPM Deployment',c:'$7K–$12K per facility (devices)',i:'$40K–$65K/yr/facility',be:'3–5 months',star:'Reduces acute events — supports overall quality score',pr:'HIGH'},
+  {d:'Infusion Therapy',c:'$15K–$25K per facility',i:'$90K–$140K/yr/facility',be:'4–6 months',star:'Prevents transfers — direct readmission benefit',pr:'MEDIUM'},
+];
+var t1data=[
+  {nm:'Virginia 3-SNF Portfolio (Lynchburg Area)',tp:'Skilled Nursing — Geographic Density',st:'ACTIVELY MARKETED',sc:'#C8923A',det:'Hill Valley already operates Summit Health & Rehab, Guggenheimer Health & Rehab and Tate Springs Health & Rehab in Lynchburg, and Fairmont Crossing & Oakwood in Amherst/Bedford. Acquiring adjacent SNFs deepens HV density and creates regional operational efficiencies. Blueprint Healthcare brokering multiple VA listings in this corridor.',sz:'$8M–$25M per facility',bd:'100–180 beds each',geo:'Virginia (Lynchburg corridor)',fit:'HIGH',roi:'Immediate operational synergy with existing HV VA team. Ancillary programs scale across new facilities on Day 1. Physician liaison network already in place.',src:'Blueprint Healthcare / Evans Senior Investments / SNN Q1 2026',c:'#C8923A'},
+  {nm:'Tennessee SNF Portfolio Exit (Davidson County)',tp:'Skilled Nursing — Existing State Growth',st:'PE OPERATOR EXIT',sc:'#3D6FB5',det:'PE-owned SNF operator in Nashville/Davidson County area exploring exit after 5-year hold. 2–3 facilities with solid occupancy and Medicare mix but needs operational investment. HV already operates McKendree Village in Davidson County — natural adjacency play.',sz:'$12M–$35M',bd:'2–3 facilities / 280–400 beds',geo:'Tennessee (Nashville MSA)',fit:'HIGH',roi:'HV already has Nashville brand presence, operational staff, and payer relationships. Zero new market entry cost. Ancillary programs deployable immediately post-transition.',src:'Skilled Nursing News / LTC Deal Tracker Q1 2026',c:'#3D6FB5'},
+  {nm:'Infusion Pharmacy — Regional (Mid-Atlantic)',tp:'Ancillary Acquisition — Infusion Revenue',st:'SEEKING STRATEGIC PARTNER',sc:'#C45278',det:'Regional home infusion and specialty pharmacy serving MD, VA, and WV — exactly the HV footprint. 200+ active infusion patients, existing compounding and specialty drug capabilities. Owner seeking strategic healthcare system partner vs. standalone PE exit.',sz:'$3M–$10M',bd:'200+ active patients',geo:'MD, VA, WV',fit:'HIGH',roi:'Instantly unlocks infusion therapy revenue across all HV MD/VA/WV facilities. Eliminates need for pharmacy partnership fees. Proprietary drug procurement improves margins significantly.',src:'Healthcare M&A Boutique / Synergy Business Brokers Q1 2026',c:'#C45278'},
+  {nm:'North Carolina SNF (Charlotte Area)',tp:'Skilled Nursing — New State Entry',st:'ACTIVELY MARKETED',sc:'#3BA87A',det:'Standalone 120-bed SNF in Charlotte MSA listed via Blueprint Healthcare. 84% occupancy, strong Medicare mix, experienced clinical leadership. Owner retiring after 18-year run. NC is immediately adjacent to HV Virginia and Tennessee operations.',sz:'$5M–$15M',bd:'120 beds',geo:'North Carolina (Charlotte MSA)',fit:'MEDIUM',roi:'First NC facility establishes Hill Valley brand in a major Southeast market. Platform for further NC/SC expansion. HV operational model applies immediately — People First rebrand.',src:'Blueprint Healthcare Real Estate / SNN Q1 2026',c:'#3BA87A'}
+];
+var t2data=[
+  {nm:'Washington State SNF Portfolio Expansion',sig:'HV already operates Spokane Health & Rehabilitation in WA. Multiple SNF operators in eastern WA and Puget Sound are exploring exits as reimbursement pressure grows. WA is high-rate state with strong Medicaid managed care infrastructure.',sz:'$6M–$20M per facility',why:'HV has WA operational infrastructure. Adding 2–3 WA facilities creates regional density and spreads liaison and ancillary coordinator costs. WA is a strong reimbursement state.',urg:'MONITOR — 6–9 months',c:'#C8923A'},
+  {nm:'Geri-Psych Group (VA/TN/MD)',sig:'Multiple geriatric psychiatry groups serving HV states are at succession planning stage. HV\'s behavioral health program will initially use contractor groups — acquisition converts that cost center to a revenue generator.',sz:'$1M–$4M',why:'Acquiring the BH group HV already contracts with eliminates contractor fees, improves program margin from 40% to 65%, and creates a platform to expand behavioral health nationally.',urg:'EVALUATE — 6 months',c:'#7B5CF0'},
+  {nm:'Nevada SNF Portfolio Consolidation',sig:'HV operates in NV. Multiple smaller operators (3–5 facilities each) in Las Vegas and Reno markets are struggling with staffing costs and exploring exits. NV Medicaid rates improving under state reform.',sz:'$8M–$22M per portfolio',why:'NV consolidation adds density, spreads HV overhead, and creates a stronger Las Vegas/Reno MA preferred network position. High private-pay potential in Las Vegas market.',urg:'PIPELINE — 12 months',c:'#3D6FB5'},
+  {nm:'RPM Technology Platform',sig:'Post-pandemic RPM market is rationalizing — several LTC-focused RPM platforms are available at pre-2021 valuations. BioIntelliSense, Current Health, and smaller competitors have made acquisitions. HV deploying RPM across 39 facilities creates captive installation base.',sz:'$2M–$8M',why:'Acquiring RPM platform converts $300K/yr in platform fees to owned technology + additional licensing revenue from non-HV facilities using the platform.',urg:'EVALUATE — 9 months',c:'#2ABFB0'},
+  {nm:'South Carolina First Entry',sig:'SC is immediately adjacent to NC and has strong SNF market with CON protections. Multiple operators in Columbia and Greenville areas are at ownership transition stage.',sz:'$5M–$15M',why:'SC CON protections create a moat once HV establishes presence. High Medicare SNF rates. Natural extension of NC entry — same operational infrastructure.',urg:'AFTER NC ENTRY — 2027',c:'#3BA87A'},
+  {nm:'Home Health Agency (HV States)',sig:'Home health is the natural care continuum extension after SNF discharge. Multiple PDGM-compliant home health agencies in VA, TN, and MD are available at attractive valuations post-Medicare rate clarification.',sz:'$3M–$12M',why:"Extends Hill Valley's 'People First' model from SNF to the home. Captures post-discharge patients who continue to need care. Creates strong TCM and CCM billing synergy.",urg:'MONITOR — 12–18 months',c:'#C45278'}
+];
+var acqActions=[
+  {a:'Engage Blueprint Healthcare & Evans SI',det:'Retain both firms for buy-side representation — they have active VA and TN deal flow and brokered HV\'s prior VA portfolio sale at $59M.',due:'Week 1–2',c:'#C8923A'},
+  {a:'VA Lynchburg Corridor Outreach',det:'HV already operates 5 facilities in this corridor. Contact owners of adjacent SNFs directly — "natural neighbor" conversation, not a broker process.',due:'Week 1–3',c:'#3D6FB5'},
+  {a:'TN Nashville SNF Evaluation',det:'HV\'s McKendree Village is in Davidson County. Request financials on PE-owned group in the area. Operational adjacency = fastest integration timeline in HV portfolio.',due:'Week 2–4',c:'#3BA87A'},
+  {a:'Infusion Pharmacy LOI',det:'The Mid-Atlantic infusion pharmacy serving HV states is a direct strategic fit. Initiate NDA immediately. This asset directly enables the highest-revenue ancillary program.',due:'Week 2–3',c:'#C45278'},
+  {a:'NC Charlotte SNF Diligence',det:'Request facility financials, CMS star history, and payer mix data from Blueprint Healthcare. First NC facility sets the platform for HV Southeast expansion.',due:'Week 3–5',c:'#3BA87A'},
+  {a:'Build M&A Pipeline in CRM',det:'All 10+ acquisition targets logged in CRM with deal status, contact, estimated size, HV fit score, and ancillary revenue potential. CGO reviews monthly with CEO and CFO.',due:'Week 3–5',c:'#7B5CF0'}
+];
+
+function h(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+
+(function(){var el=document.getElementById('quals-el');quals.forEach(function(q){el.innerHTML+='<div class="resp-card"><div class="rh" style="background:'+q.c+'14;border-color:'+q.c+'30"><div class="ri" style="color:'+q.c+'">'+q.icon+'</div><div class="rn">'+q.q+'</div></div><div class="rb"><div><div class="rlbl" style="color:'+q.c+'">CGO QUALIFICATION</div><p class="rverb" style="border-color:'+q.c+'">'+q.v+'</p></div><div><div class="rlbl" style="color:#8A9AAA">WHAT THIS MEANS AT HILL VALLEY</div><p style="font-size:11px;color:#A8B8C4;line-height:1.7">'+q.ctx+'</p></div></div></div>';});})();
+(function(){var el=document.getElementById('resps-el');resps.forEach(function(r){var li=r.exec.map(function(x){return '<li><span style="color:'+r.c+'">›</span>'+h(x)+'</li>';}).join('');el.innerHTML+='<div class="resp-card" style="margin-bottom:12px"><div class="rh" style="background:'+r.c+'14;border-color:'+r.c+'30"><div class="ri" style="color:'+r.c+'">'+r.icon+'</div><div class="rn">'+r.nm+'</div></div><div class="rb"><div><div class="rlbl" style="color:'+r.c+'">RESPONSIBILITY</div><p class="rverb" style="border-color:'+r.c+'">'+r.v+'</p></div><div><div class="rlbl" style="color:#8A9AAA">HOW WE EXECUTE AT HILL VALLEY</div><ul class="rexec">'+li+'</ul></div></div></div>';});})();
+(function(){var el=document.getElementById('qw-el');qwins.forEach(function(q){var li=q.items.map(function(x){return '<li><span style="color:'+q.c+'">›</span>'+h(x)+'</li>';}).join('');el.innerHTML+='<div class="qwc" style="border-top:2px solid '+q.c+'"><div class="qwp" style="color:'+q.c+'">'+q.period+'</div><ul class="qwl">'+li+'</ul></div>';});})();
+(function(){var el=document.getElementById('sales-org-el');salesOrg.forEach(function(r){el.innerHTML+='<div class="org-row" style="border-left:3px solid '+r.c+'"><div><div class="orole">'+r.role+'</div><div class="orep" style="color:'+r.c+'">REPORTS TO: '+r.rep.toUpperCase()+'</div></div><div class="oscope">'+r.scope+'</div><div class="okpi" style="background:'+r.c+'14;border:1px solid '+r.c+'28"><div class="okl" style="color:'+r.c+'">PRIMARY KPI</div><div class="okv">'+r.kpi+'</div></div></div>';});})();
+(function(){var tb=document.getElementById('roi-el');roiD.forEach(function(r){var bs=r.pr==='HIGH'?'background:rgba(200,146,58,.1);border:1px solid rgba(200,146,58,.35);color:#C8923A':'background:rgba(61,111,181,.1);border:1px solid rgba(61,111,181,.35);color:#3D6FB5';tb.innerHTML+='<tr><td style="font-weight:600;color:#F2EDE8">'+r.d+'</td><td style="color:#A8B8C4">'+r.c+'</td><td style="color:#A8B8C4">'+r.i+'</td><td style="color:#3D6FB5">'+r.be+'</td><td style="color:#3BA87A;font-size:10px">'+r.star+'</td><td><span style="font-family:\'JetBrains Mono\',monospace;font-size:8px;letter-spacing:.07em;border-radius:4px;padding:3px 8px;'+bs+'">'+r.pr+'</span></td></tr>';});})();
+(function(){var el=document.getElementById('t1-el');t1data.forEach(function(t){el.innerHTML+='<div class="deal-card" style="border-left:3px solid '+t.c+'"><div class="dh"><div><div class="dn">'+t.nm+' <span style="font-family:\'JetBrains Mono\',monospace;font-size:8px;letter-spacing:.07em;border-radius:3px;padding:2px 7px;background:'+t.sc+'18;border:1px solid '+t.sc+'35;color:'+t.sc+';margin-left:8px">'+t.st+'</span></div><div class="dt" style="color:'+t.c+'">'+t.tp+'</div></div><div class="dmeta"><div class="dchip"><div class="dcl">DEAL SIZE</div><div class="dcv">'+t.sz+'</div></div><div class="dchip"><div class="dcl">SCALE</div><div class="dcv">'+t.bd+'</div></div><div class="dchip"><div class="dcl">GEOGRAPHY</div><div class="dcv">'+t.geo+'</div></div></div></div><div class="db"><div><div class="dilbl">DEAL INTELLIGENCE</div><p class="ditxt">'+t.det+'</p><div class="dsrc">Source: '+t.src+'</div></div><div><div class="droilbl">HILL VALLEY STRATEGIC ROI</div><p class="ditxt" style="color:#e0d8d0">'+t.roi+'</p><br><span style="font-family:\'JetBrains Mono\',monospace;font-size:8px;letter-spacing:.07em;border-radius:3px;padding:3px 8px;'+(t.fit==='HIGH'?'background:rgba(200,146,58,.1);border:1px solid rgba(200,146,58,.35);color:#C8923A':'background:rgba(61,111,181,.1);border:1px solid rgba(61,111,181,.35);color:#3D6FB5')+'">'+t.fit+' FIT</span></div></div></div>';});})();
+(function(){var el=document.getElementById('t2-el');t2data.forEach(function(t){el.innerHTML+='<div class="watching" style="border-top:2px solid '+t.c+'"><div class="wt"><div class="wn">'+t.nm+'</div><div class="wu" style="color:'+t.c+';background:'+t.c+'14;border:1px solid '+t.c+'30">'+t.urg+'</div></div><div class="wsz" style="color:'+t.c+'">Est. Size: '+t.sz+'</div><p class="wsig"><span>Market Signal: </span>'+t.sig+'</p><p class="wwhy"><span>Hill Valley Fit: </span>'+t.why+'</p></div>';});})();
+(function(){var el=document.getElementById('acq-action-el');acqActions.forEach(function(a){el.innerHTML+='<div class="acard" style="border-left:3px solid '+a.c+'"><div class="atop"><div class="anm">'+a.a+'</div><div class="adu" style="color:'+a.c+'">'+a.due+'</div></div><p class="adsc">'+a.det+'</p></div>';});})();
+
+function buildDash(){
+  CB.dash=true;
+  var grid={color:'rgba(30,42,56,.8)',drawBorder:false};
+  var ticks={color:'#8A9AAA',font:{size:10}};
+  new Chart(document.getElementById('revChart'),{type:'bar',data:{labels:['2025','2026','2027','2028','2029'],datasets:[{label:'Core Revenue ($M)',data:[28,34,42,52,57],backgroundColor:'rgba(61,111,181,.7)',borderRadius:4},{label:'Ancillary Revenue ($M)',data:[2.1,5.5,9,13,18],backgroundColor:'#C8923A',borderRadius:4}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{color:'#8A9AAA',font:{size:10},boxWidth:10}},tooltip:{callbacks:{label:function(c){return c.dataset.label+': $'+c.raw+'M'}}}},scales:{x:{stacked:false,grid:grid,ticks:ticks},y:{stacked:false,grid:grid,ticks:{color:'#8A9AAA',font:{size:10},callback:function(v){return '$'+v+'M'}}}}}});
+  new Chart(document.getElementById('facChart'),{type:'line',data:{labels:['2025','2026','2027','2028','2029'],datasets:[{label:'Facilities',data:[39,47,58,66,75],borderColor:'#C8923A',backgroundColor:'rgba(200,146,58,.1)',fill:true,tension:.4,pointBackgroundColor:'#C8923A',pointRadius:5},{label:'Target',data:[39,48,60,68,78],borderColor:'#3D6FB5',borderDash:[5,4],fill:false,tension:.4,pointRadius:0}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{color:'#8A9AAA',font:{size:10},boxWidth:10}}},scales:{x:{grid:grid,ticks:ticks},y:{grid:grid,ticks:ticks}}}});
+}
+function buildRoad(){
+  CB.road=true;
+  var grid={color:'rgba(30,42,56,.8)',drawBorder:false};
+  var ticks={color:'#8A9AAA',font:{size:10}};
+  new Chart(document.getElementById('roadChart'),{type:'line',data:{labels:['2025','2026','2027','2028','2029'],datasets:[{label:'Total Revenue ($M)',data:[30,40,51,65,75],borderColor:'#C8923A',backgroundColor:'rgba(200,146,58,.1)',fill:true,tension:.4,pointBackgroundColor:'#C8923A',pointRadius:5},{label:'Ancillary Revenue ($M)',data:[2.1,5.5,9,13,18],borderColor:'#3BA87A',backgroundColor:'rgba(59,168,122,.08)',fill:true,tension:.4,pointRadius:4,pointBackgroundColor:'#3BA87A'},{label:'Portfolio Facilities',data:[39,47,58,66,75],borderColor:'#3D6FB5',borderDash:[5,4],fill:false,tension:.4,pointRadius:0}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{color:'#8A9AAA',font:{size:10},boxWidth:10}}},scales:{x:{grid:grid,ticks:ticks},y:{grid:grid,ticks:{color:'#8A9AAA',font:{size:10},callback:function(v){return v>=30?'$'+v+'M':v+' fac'}}}}}});
+}
+</script>
+</body>
+</html>
